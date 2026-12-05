@@ -20,7 +20,10 @@
 
 This project turns the owner's photos into vector portraits (SVG). The main style is a banknote-type engraving. Halftone and stipple are alternatives. Every line and dot in a portrait comes from code that reads the real photo.
 
-![Engraved portraits from six photos](docs/img/hero.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero_dark.png">
+  <img src="docs/img/hero_light.png" alt="Engraved portraits from six photos">
+</picture>
 
 The work has two parts:
 

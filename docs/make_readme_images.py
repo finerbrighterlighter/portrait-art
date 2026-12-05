@@ -23,9 +23,22 @@ def save(im, name, w=1400):
     if im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
     im.save(OUT / name, quality=85, optimize=True)
 
-# 1 hero: engraving across photos
+# 1 hero: engraving across photos, transparent, one strip per GitHub theme (README <picture>)
+# light: dark lines for light mode; dark: the inverted master with light lines. Ink = GitHub text colour.
+def svg_ink(path, h, ink):
+    t = path.read_text().replace("var(--pk-ink, #00205b)", ink).replace("var(--pk-ink, #fff6c8)", ink)
+    return Image.open(io.BytesIO(cairosvg.svg2png(bytestring=t.encode(), output_height=h))).convert("RGBA")
+
+def strip(ims, gap=36):
+    ims = [i.crop((b[0], 0, b[2], i.height)) for i in ims for b in [i.getchannel("A").getbbox()]]   # trim side space: even gaps
+    sh = Image.new("RGBA", (sum(i.width for i in ims) + gap * (len(ims) - 1), ims[0].height), (0, 0, 0, 0)); x = 0
+    for i in ims: sh.alpha_composite(i, (x, 0)); x += i.width + gap
+    if sh.width > 1400: sh = sh.resize((1400, round(sh.height * 1400 / sh.width)), Image.LANCZOS)
+    return sh.quantize(64, method=Image.Quantize.FASTOCTREE)    # line art: 64 colours keep the edges, PNG stays small
+
 names = ["closeup", "hood", "boat", "calton", "laugh", "scrubs"]
-save(row([svg(K / n / "engraving" / f"{n}_engraving_station.svg", 420) for n in names], 420), "hero.jpg")
+for mode, suffix, ink in (("light", "", "#1f2328"), ("dark", "_dark", "#f0f6fc")):
+    strip([svg_ink(K / n / "engraving" / f"{n}_engraving_transparent{suffix}.svg", 420, ink) for n in names]).save(OUT / f"hero_{mode}.png", optimize=True)
 # 2 styles on one photo
 st = ["engraving", "engraving_bold", "engraving_scene", "halftone", "stipple"]
 save(row([svg(K / "closeup" / s / f"closeup_{s}_station.svg", 380) for s in st], 380, st), "styles.jpg")
