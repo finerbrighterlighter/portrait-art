@@ -1,0 +1,3628 @@
+{
+ "version": 1,
+ "default": {
+  "photo": "closeup",
+  "style": "engraving",
+  "variant": "transparent",
+  "why": "one face tile on duck_station; recolour with a CSS mask (kit/README.md)"
+ },
+ "palettes": {
+  "station": {
+   "ink": "#00205b",
+   "paper": "#fff6c8",
+   "master": "normal"
+  },
+  "ink": {
+   "ink": "#111111",
+   "paper": "#ffffff",
+   "master": "normal"
+  },
+  "red": {
+   "ink": "#ba0c2f",
+   "paper": "#ffffff",
+   "master": "normal"
+  },
+  "yellow": {
+   "ink": "#00205b",
+   "paper": "#ffdc00",
+   "master": "normal"
+  },
+  "sepia": {
+   "ink": "#3b2a1d",
+   "paper": "#f3e9d6",
+   "master": "normal"
+  },
+  "night": {
+   "ink": "#fff6c8",
+   "paper": "#00205b",
+   "master": "inverted"
+  },
+  "chalk": {
+   "ink": "#f2f2f2",
+   "paper": "#111111",
+   "master": "inverted"
+  }
+ },
+ "styles": {
+  "engraving": "main; tiles and pages",
+  "engraving_bold": "small tiles 190-240 px",
+  "engraving_scene": "with the place, wide images",
+  "halftone": "bold graphic alternative",
+  "stipple": "print-like detail"
+ },
+ "variants": {
+  "themable": "inline SVG, --pk-ink / --pk-paper",
+  "transparent": "CSS mask, light themes",
+  "transparent_dark": "CSS mask, light ink on dark paper",
+  "<palette>": "fixed colours"
+ },
+ "portraits": {
+  "closeup": {
+   "_source": {
+    "photo": "selfie_closeup.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "closeup/engraving/closeup_engraving_themable.svg",
+     "gzip_kb": 22.7
+    },
+    "transparent": {
+     "file": "closeup/engraving/closeup_engraving_transparent.svg",
+     "gzip_kb": 22.7
+    },
+    "station": {
+     "file": "closeup/engraving/closeup_engraving_station.svg",
+     "gzip_kb": 22.7
+    },
+    "ink": {
+     "file": "closeup/engraving/closeup_engraving_ink.svg",
+     "gzip_kb": 22.7
+    },
+    "red": {
+     "file": "closeup/engraving/closeup_engraving_red.svg",
+     "gzip_kb": 22.7
+    },
+    "yellow": {
+     "file": "closeup/engraving/closeup_engraving_yellow.svg",
+     "gzip_kb": 22.7
+    },
+    "sepia": {
+     "file": "closeup/engraving/closeup_engraving_sepia.svg",
+     "gzip_kb": 22.7
+    },
+    "transparent_dark": {
+     "file": "closeup/engraving/closeup_engraving_transparent_dark.svg",
+     "gzip_kb": 23.5
+    },
+    "night": {
+     "file": "closeup/engraving/closeup_engraving_night.svg",
+     "gzip_kb": 23.5
+    },
+    "chalk": {
+     "file": "closeup/engraving/closeup_engraving_chalk.svg",
+     "gzip_kb": 23.5
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_themable.svg",
+     "gzip_kb": 26.3
+    },
+    "transparent": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_transparent.svg",
+     "gzip_kb": 26.3
+    },
+    "station": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_station.svg",
+     "gzip_kb": 26.3
+    },
+    "ink": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_ink.svg",
+     "gzip_kb": 26.3
+    },
+    "red": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_red.svg",
+     "gzip_kb": 26.3
+    },
+    "yellow": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_yellow.svg",
+     "gzip_kb": 26.3
+    },
+    "sepia": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_sepia.svg",
+     "gzip_kb": 26.3
+    },
+    "transparent_dark": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 27.1
+    },
+    "night": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_night.svg",
+     "gzip_kb": 27.1
+    },
+    "chalk": {
+     "file": "closeup/engraving_scene/closeup_engraving_scene_chalk.svg",
+     "gzip_kb": 27.1
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_themable.svg",
+     "gzip_kb": 18.1
+    },
+    "transparent": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_transparent.svg",
+     "gzip_kb": 18.1
+    },
+    "station": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_station.svg",
+     "gzip_kb": 18.1
+    },
+    "ink": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_ink.svg",
+     "gzip_kb": 18.1
+    },
+    "red": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_red.svg",
+     "gzip_kb": 18.1
+    },
+    "yellow": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_yellow.svg",
+     "gzip_kb": 18.1
+    },
+    "sepia": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_sepia.svg",
+     "gzip_kb": 18.1
+    },
+    "transparent_dark": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 18.6
+    },
+    "night": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_night.svg",
+     "gzip_kb": 18.6
+    },
+    "chalk": {
+     "file": "closeup/engraving_bold/closeup_engraving_bold_chalk.svg",
+     "gzip_kb": 18.6
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "closeup/halftone/closeup_halftone_themable.svg",
+     "gzip_kb": 12.8
+    },
+    "transparent": {
+     "file": "closeup/halftone/closeup_halftone_transparent.svg",
+     "gzip_kb": 12.8
+    },
+    "station": {
+     "file": "closeup/halftone/closeup_halftone_station.svg",
+     "gzip_kb": 12.8
+    },
+    "ink": {
+     "file": "closeup/halftone/closeup_halftone_ink.svg",
+     "gzip_kb": 12.8
+    },
+    "red": {
+     "file": "closeup/halftone/closeup_halftone_red.svg",
+     "gzip_kb": 12.8
+    },
+    "yellow": {
+     "file": "closeup/halftone/closeup_halftone_yellow.svg",
+     "gzip_kb": 12.8
+    },
+    "sepia": {
+     "file": "closeup/halftone/closeup_halftone_sepia.svg",
+     "gzip_kb": 12.8
+    },
+    "transparent_dark": {
+     "file": "closeup/halftone/closeup_halftone_transparent_dark.svg",
+     "gzip_kb": 12.8
+    },
+    "night": {
+     "file": "closeup/halftone/closeup_halftone_night.svg",
+     "gzip_kb": 12.8
+    },
+    "chalk": {
+     "file": "closeup/halftone/closeup_halftone_chalk.svg",
+     "gzip_kb": 12.8
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "closeup/stipple/closeup_stipple_themable.svg",
+     "gzip_kb": 38.2
+    },
+    "transparent": {
+     "file": "closeup/stipple/closeup_stipple_transparent.svg",
+     "gzip_kb": 38.1
+    },
+    "station": {
+     "file": "closeup/stipple/closeup_stipple_station.svg",
+     "gzip_kb": 38.1
+    },
+    "ink": {
+     "file": "closeup/stipple/closeup_stipple_ink.svg",
+     "gzip_kb": 38.1
+    },
+    "red": {
+     "file": "closeup/stipple/closeup_stipple_red.svg",
+     "gzip_kb": 38.1
+    },
+    "yellow": {
+     "file": "closeup/stipple/closeup_stipple_yellow.svg",
+     "gzip_kb": 38.1
+    },
+    "sepia": {
+     "file": "closeup/stipple/closeup_stipple_sepia.svg",
+     "gzip_kb": 38.1
+    },
+    "transparent_dark": {
+     "file": "closeup/stipple/closeup_stipple_transparent_dark.svg",
+     "gzip_kb": 38.6
+    },
+    "night": {
+     "file": "closeup/stipple/closeup_stipple_night.svg",
+     "gzip_kb": 38.6
+    },
+    "chalk": {
+     "file": "closeup/stipple/closeup_stipple_chalk.svg",
+     "gzip_kb": 38.6
+    },
+    "_viewbox": [
+     800.0,
+     1067.0
+    ]
+   }
+  },
+  "grass": {
+   "_source": {
+    "photo": "selfie.webp",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "grass/engraving/grass_engraving_themable.svg",
+     "gzip_kb": 18.0
+    },
+    "transparent": {
+     "file": "grass/engraving/grass_engraving_transparent.svg",
+     "gzip_kb": 18.0
+    },
+    "station": {
+     "file": "grass/engraving/grass_engraving_station.svg",
+     "gzip_kb": 18.0
+    },
+    "ink": {
+     "file": "grass/engraving/grass_engraving_ink.svg",
+     "gzip_kb": 18.0
+    },
+    "red": {
+     "file": "grass/engraving/grass_engraving_red.svg",
+     "gzip_kb": 18.0
+    },
+    "yellow": {
+     "file": "grass/engraving/grass_engraving_yellow.svg",
+     "gzip_kb": 18.0
+    },
+    "sepia": {
+     "file": "grass/engraving/grass_engraving_sepia.svg",
+     "gzip_kb": 18.0
+    },
+    "transparent_dark": {
+     "file": "grass/engraving/grass_engraving_transparent_dark.svg",
+     "gzip_kb": 19.0
+    },
+    "night": {
+     "file": "grass/engraving/grass_engraving_night.svg",
+     "gzip_kb": 19.0
+    },
+    "chalk": {
+     "file": "grass/engraving/grass_engraving_chalk.svg",
+     "gzip_kb": 19.0
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "grass/engraving_scene/grass_engraving_scene_themable.svg",
+     "gzip_kb": 36.4
+    },
+    "transparent": {
+     "file": "grass/engraving_scene/grass_engraving_scene_transparent.svg",
+     "gzip_kb": 36.4
+    },
+    "station": {
+     "file": "grass/engraving_scene/grass_engraving_scene_station.svg",
+     "gzip_kb": 36.4
+    },
+    "ink": {
+     "file": "grass/engraving_scene/grass_engraving_scene_ink.svg",
+     "gzip_kb": 36.4
+    },
+    "red": {
+     "file": "grass/engraving_scene/grass_engraving_scene_red.svg",
+     "gzip_kb": 36.4
+    },
+    "yellow": {
+     "file": "grass/engraving_scene/grass_engraving_scene_yellow.svg",
+     "gzip_kb": 36.4
+    },
+    "sepia": {
+     "file": "grass/engraving_scene/grass_engraving_scene_sepia.svg",
+     "gzip_kb": 36.4
+    },
+    "transparent_dark": {
+     "file": "grass/engraving_scene/grass_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 36.7
+    },
+    "night": {
+     "file": "grass/engraving_scene/grass_engraving_scene_night.svg",
+     "gzip_kb": 36.7
+    },
+    "chalk": {
+     "file": "grass/engraving_scene/grass_engraving_scene_chalk.svg",
+     "gzip_kb": 36.7
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "grass/engraving_bold/grass_engraving_bold_themable.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent": {
+     "file": "grass/engraving_bold/grass_engraving_bold_transparent.svg",
+     "gzip_kb": 15.2
+    },
+    "station": {
+     "file": "grass/engraving_bold/grass_engraving_bold_station.svg",
+     "gzip_kb": 15.2
+    },
+    "ink": {
+     "file": "grass/engraving_bold/grass_engraving_bold_ink.svg",
+     "gzip_kb": 15.2
+    },
+    "red": {
+     "file": "grass/engraving_bold/grass_engraving_bold_red.svg",
+     "gzip_kb": 15.2
+    },
+    "yellow": {
+     "file": "grass/engraving_bold/grass_engraving_bold_yellow.svg",
+     "gzip_kb": 15.2
+    },
+    "sepia": {
+     "file": "grass/engraving_bold/grass_engraving_bold_sepia.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent_dark": {
+     "file": "grass/engraving_bold/grass_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 15.9
+    },
+    "night": {
+     "file": "grass/engraving_bold/grass_engraving_bold_night.svg",
+     "gzip_kb": 15.9
+    },
+    "chalk": {
+     "file": "grass/engraving_bold/grass_engraving_bold_chalk.svg",
+     "gzip_kb": 15.9
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "grass/halftone/grass_halftone_themable.svg",
+     "gzip_kb": 11.6
+    },
+    "transparent": {
+     "file": "grass/halftone/grass_halftone_transparent.svg",
+     "gzip_kb": 11.5
+    },
+    "station": {
+     "file": "grass/halftone/grass_halftone_station.svg",
+     "gzip_kb": 11.5
+    },
+    "ink": {
+     "file": "grass/halftone/grass_halftone_ink.svg",
+     "gzip_kb": 11.5
+    },
+    "red": {
+     "file": "grass/halftone/grass_halftone_red.svg",
+     "gzip_kb": 11.5
+    },
+    "yellow": {
+     "file": "grass/halftone/grass_halftone_yellow.svg",
+     "gzip_kb": 11.5
+    },
+    "sepia": {
+     "file": "grass/halftone/grass_halftone_sepia.svg",
+     "gzip_kb": 11.5
+    },
+    "transparent_dark": {
+     "file": "grass/halftone/grass_halftone_transparent_dark.svg",
+     "gzip_kb": 11.5
+    },
+    "night": {
+     "file": "grass/halftone/grass_halftone_night.svg",
+     "gzip_kb": 11.5
+    },
+    "chalk": {
+     "file": "grass/halftone/grass_halftone_chalk.svg",
+     "gzip_kb": 11.5
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "grass/stipple/grass_stipple_themable.svg",
+     "gzip_kb": 36.2
+    },
+    "transparent": {
+     "file": "grass/stipple/grass_stipple_transparent.svg",
+     "gzip_kb": 36.2
+    },
+    "station": {
+     "file": "grass/stipple/grass_stipple_station.svg",
+     "gzip_kb": 36.1
+    },
+    "ink": {
+     "file": "grass/stipple/grass_stipple_ink.svg",
+     "gzip_kb": 36.1
+    },
+    "red": {
+     "file": "grass/stipple/grass_stipple_red.svg",
+     "gzip_kb": 36.1
+    },
+    "yellow": {
+     "file": "grass/stipple/grass_stipple_yellow.svg",
+     "gzip_kb": 36.1
+    },
+    "sepia": {
+     "file": "grass/stipple/grass_stipple_sepia.svg",
+     "gzip_kb": 36.1
+    },
+    "transparent_dark": {
+     "file": "grass/stipple/grass_stipple_transparent_dark.svg",
+     "gzip_kb": 37.4
+    },
+    "night": {
+     "file": "grass/stipple/grass_stipple_night.svg",
+     "gzip_kb": 37.3
+    },
+    "chalk": {
+     "file": "grass/stipple/grass_stipple_chalk.svg",
+     "gzip_kb": 37.3
+    },
+    "_viewbox": [
+     800.0,
+     1067.0
+    ]
+   }
+  },
+  "bench": {
+   "_source": {
+    "photo": "bench_edinburgh.jpg",
+    "mask": "bench_edinburgh.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "bench/engraving/bench_engraving_themable.svg",
+     "gzip_kb": 7.9
+    },
+    "transparent": {
+     "file": "bench/engraving/bench_engraving_transparent.svg",
+     "gzip_kb": 7.9
+    },
+    "station": {
+     "file": "bench/engraving/bench_engraving_station.svg",
+     "gzip_kb": 7.9
+    },
+    "ink": {
+     "file": "bench/engraving/bench_engraving_ink.svg",
+     "gzip_kb": 7.9
+    },
+    "red": {
+     "file": "bench/engraving/bench_engraving_red.svg",
+     "gzip_kb": 7.9
+    },
+    "yellow": {
+     "file": "bench/engraving/bench_engraving_yellow.svg",
+     "gzip_kb": 7.9
+    },
+    "sepia": {
+     "file": "bench/engraving/bench_engraving_sepia.svg",
+     "gzip_kb": 7.9
+    },
+    "transparent_dark": {
+     "file": "bench/engraving/bench_engraving_transparent_dark.svg",
+     "gzip_kb": 8.3
+    },
+    "night": {
+     "file": "bench/engraving/bench_engraving_night.svg",
+     "gzip_kb": 8.3
+    },
+    "chalk": {
+     "file": "bench/engraving/bench_engraving_chalk.svg",
+     "gzip_kb": 8.3
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "bench/engraving_scene/bench_engraving_scene_themable.svg",
+     "gzip_kb": 20.0
+    },
+    "transparent": {
+     "file": "bench/engraving_scene/bench_engraving_scene_transparent.svg",
+     "gzip_kb": 20.0
+    },
+    "station": {
+     "file": "bench/engraving_scene/bench_engraving_scene_station.svg",
+     "gzip_kb": 20.0
+    },
+    "ink": {
+     "file": "bench/engraving_scene/bench_engraving_scene_ink.svg",
+     "gzip_kb": 20.0
+    },
+    "red": {
+     "file": "bench/engraving_scene/bench_engraving_scene_red.svg",
+     "gzip_kb": 20.0
+    },
+    "yellow": {
+     "file": "bench/engraving_scene/bench_engraving_scene_yellow.svg",
+     "gzip_kb": 20.0
+    },
+    "sepia": {
+     "file": "bench/engraving_scene/bench_engraving_scene_sepia.svg",
+     "gzip_kb": 20.0
+    },
+    "transparent_dark": {
+     "file": "bench/engraving_scene/bench_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 19.6
+    },
+    "night": {
+     "file": "bench/engraving_scene/bench_engraving_scene_night.svg",
+     "gzip_kb": 19.6
+    },
+    "chalk": {
+     "file": "bench/engraving_scene/bench_engraving_scene_chalk.svg",
+     "gzip_kb": 19.6
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "bench/engraving_bold/bench_engraving_bold_themable.svg",
+     "gzip_kb": 7.2
+    },
+    "transparent": {
+     "file": "bench/engraving_bold/bench_engraving_bold_transparent.svg",
+     "gzip_kb": 7.1
+    },
+    "station": {
+     "file": "bench/engraving_bold/bench_engraving_bold_station.svg",
+     "gzip_kb": 7.1
+    },
+    "ink": {
+     "file": "bench/engraving_bold/bench_engraving_bold_ink.svg",
+     "gzip_kb": 7.1
+    },
+    "red": {
+     "file": "bench/engraving_bold/bench_engraving_bold_red.svg",
+     "gzip_kb": 7.1
+    },
+    "yellow": {
+     "file": "bench/engraving_bold/bench_engraving_bold_yellow.svg",
+     "gzip_kb": 7.1
+    },
+    "sepia": {
+     "file": "bench/engraving_bold/bench_engraving_bold_sepia.svg",
+     "gzip_kb": 7.1
+    },
+    "transparent_dark": {
+     "file": "bench/engraving_bold/bench_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 7.4
+    },
+    "night": {
+     "file": "bench/engraving_bold/bench_engraving_bold_night.svg",
+     "gzip_kb": 7.4
+    },
+    "chalk": {
+     "file": "bench/engraving_bold/bench_engraving_bold_chalk.svg",
+     "gzip_kb": 7.4
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "bench/halftone/bench_halftone_themable.svg",
+     "gzip_kb": 8.8
+    },
+    "transparent": {
+     "file": "bench/halftone/bench_halftone_transparent.svg",
+     "gzip_kb": 8.8
+    },
+    "station": {
+     "file": "bench/halftone/bench_halftone_station.svg",
+     "gzip_kb": 8.8
+    },
+    "ink": {
+     "file": "bench/halftone/bench_halftone_ink.svg",
+     "gzip_kb": 8.7
+    },
+    "red": {
+     "file": "bench/halftone/bench_halftone_red.svg",
+     "gzip_kb": 8.8
+    },
+    "yellow": {
+     "file": "bench/halftone/bench_halftone_yellow.svg",
+     "gzip_kb": 8.8
+    },
+    "sepia": {
+     "file": "bench/halftone/bench_halftone_sepia.svg",
+     "gzip_kb": 8.8
+    },
+    "transparent_dark": {
+     "file": "bench/halftone/bench_halftone_transparent_dark.svg",
+     "gzip_kb": 8.8
+    },
+    "night": {
+     "file": "bench/halftone/bench_halftone_night.svg",
+     "gzip_kb": 8.8
+    },
+    "chalk": {
+     "file": "bench/halftone/bench_halftone_chalk.svg",
+     "gzip_kb": 8.8
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "bench/stipple/bench_stipple_themable.svg",
+     "gzip_kb": 29.6
+    },
+    "transparent": {
+     "file": "bench/stipple/bench_stipple_transparent.svg",
+     "gzip_kb": 29.6
+    },
+    "station": {
+     "file": "bench/stipple/bench_stipple_station.svg",
+     "gzip_kb": 29.6
+    },
+    "ink": {
+     "file": "bench/stipple/bench_stipple_ink.svg",
+     "gzip_kb": 29.6
+    },
+    "red": {
+     "file": "bench/stipple/bench_stipple_red.svg",
+     "gzip_kb": 29.6
+    },
+    "yellow": {
+     "file": "bench/stipple/bench_stipple_yellow.svg",
+     "gzip_kb": 29.6
+    },
+    "sepia": {
+     "file": "bench/stipple/bench_stipple_sepia.svg",
+     "gzip_kb": 29.6
+    },
+    "transparent_dark": {
+     "file": "bench/stipple/bench_stipple_transparent_dark.svg",
+     "gzip_kb": 32.2
+    },
+    "night": {
+     "file": "bench/stipple/bench_stipple_night.svg",
+     "gzip_kb": 32.2
+    },
+    "chalk": {
+     "file": "bench/stipple/bench_stipple_chalk.svg",
+     "gzip_kb": 32.2
+    },
+    "_viewbox": [
+     800.0,
+     602.0
+    ]
+   }
+  },
+  "calton": {
+   "_source": {
+    "photo": "calton_hill.jpg",
+    "mask": "calton_hill.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "calton/engraving/calton_engraving_themable.svg",
+     "gzip_kb": 15.6
+    },
+    "transparent": {
+     "file": "calton/engraving/calton_engraving_transparent.svg",
+     "gzip_kb": 15.5
+    },
+    "station": {
+     "file": "calton/engraving/calton_engraving_station.svg",
+     "gzip_kb": 15.5
+    },
+    "ink": {
+     "file": "calton/engraving/calton_engraving_ink.svg",
+     "gzip_kb": 15.5
+    },
+    "red": {
+     "file": "calton/engraving/calton_engraving_red.svg",
+     "gzip_kb": 15.5
+    },
+    "yellow": {
+     "file": "calton/engraving/calton_engraving_yellow.svg",
+     "gzip_kb": 15.5
+    },
+    "sepia": {
+     "file": "calton/engraving/calton_engraving_sepia.svg",
+     "gzip_kb": 15.5
+    },
+    "transparent_dark": {
+     "file": "calton/engraving/calton_engraving_transparent_dark.svg",
+     "gzip_kb": 14.7
+    },
+    "night": {
+     "file": "calton/engraving/calton_engraving_night.svg",
+     "gzip_kb": 14.7
+    },
+    "chalk": {
+     "file": "calton/engraving/calton_engraving_chalk.svg",
+     "gzip_kb": 14.7
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "calton/engraving_scene/calton_engraving_scene_themable.svg",
+     "gzip_kb": 27.5
+    },
+    "transparent": {
+     "file": "calton/engraving_scene/calton_engraving_scene_transparent.svg",
+     "gzip_kb": 27.5
+    },
+    "station": {
+     "file": "calton/engraving_scene/calton_engraving_scene_station.svg",
+     "gzip_kb": 27.5
+    },
+    "ink": {
+     "file": "calton/engraving_scene/calton_engraving_scene_ink.svg",
+     "gzip_kb": 27.5
+    },
+    "red": {
+     "file": "calton/engraving_scene/calton_engraving_scene_red.svg",
+     "gzip_kb": 27.5
+    },
+    "yellow": {
+     "file": "calton/engraving_scene/calton_engraving_scene_yellow.svg",
+     "gzip_kb": 27.5
+    },
+    "sepia": {
+     "file": "calton/engraving_scene/calton_engraving_scene_sepia.svg",
+     "gzip_kb": 27.5
+    },
+    "transparent_dark": {
+     "file": "calton/engraving_scene/calton_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 26.8
+    },
+    "night": {
+     "file": "calton/engraving_scene/calton_engraving_scene_night.svg",
+     "gzip_kb": 26.7
+    },
+    "chalk": {
+     "file": "calton/engraving_scene/calton_engraving_scene_chalk.svg",
+     "gzip_kb": 26.7
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "calton/engraving_bold/calton_engraving_bold_themable.svg",
+     "gzip_kb": 13.9
+    },
+    "transparent": {
+     "file": "calton/engraving_bold/calton_engraving_bold_transparent.svg",
+     "gzip_kb": 13.9
+    },
+    "station": {
+     "file": "calton/engraving_bold/calton_engraving_bold_station.svg",
+     "gzip_kb": 13.9
+    },
+    "ink": {
+     "file": "calton/engraving_bold/calton_engraving_bold_ink.svg",
+     "gzip_kb": 13.9
+    },
+    "red": {
+     "file": "calton/engraving_bold/calton_engraving_bold_red.svg",
+     "gzip_kb": 13.9
+    },
+    "yellow": {
+     "file": "calton/engraving_bold/calton_engraving_bold_yellow.svg",
+     "gzip_kb": 13.9
+    },
+    "sepia": {
+     "file": "calton/engraving_bold/calton_engraving_bold_sepia.svg",
+     "gzip_kb": 13.9
+    },
+    "transparent_dark": {
+     "file": "calton/engraving_bold/calton_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 13.8
+    },
+    "night": {
+     "file": "calton/engraving_bold/calton_engraving_bold_night.svg",
+     "gzip_kb": 13.8
+    },
+    "chalk": {
+     "file": "calton/engraving_bold/calton_engraving_bold_chalk.svg",
+     "gzip_kb": 13.8
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "calton/halftone/calton_halftone_themable.svg",
+     "gzip_kb": 20.8
+    },
+    "transparent": {
+     "file": "calton/halftone/calton_halftone_transparent.svg",
+     "gzip_kb": 20.8
+    },
+    "station": {
+     "file": "calton/halftone/calton_halftone_station.svg",
+     "gzip_kb": 20.8
+    },
+    "ink": {
+     "file": "calton/halftone/calton_halftone_ink.svg",
+     "gzip_kb": 20.8
+    },
+    "red": {
+     "file": "calton/halftone/calton_halftone_red.svg",
+     "gzip_kb": 20.8
+    },
+    "yellow": {
+     "file": "calton/halftone/calton_halftone_yellow.svg",
+     "gzip_kb": 20.8
+    },
+    "sepia": {
+     "file": "calton/halftone/calton_halftone_sepia.svg",
+     "gzip_kb": 20.8
+    },
+    "transparent_dark": {
+     "file": "calton/halftone/calton_halftone_transparent_dark.svg",
+     "gzip_kb": 20.8
+    },
+    "night": {
+     "file": "calton/halftone/calton_halftone_night.svg",
+     "gzip_kb": 20.8
+    },
+    "chalk": {
+     "file": "calton/halftone/calton_halftone_chalk.svg",
+     "gzip_kb": 20.8
+    },
+    "_viewbox": [
+     1000.0,
+     753.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "calton/stipple/calton_stipple_themable.svg",
+     "gzip_kb": 35.2
+    },
+    "transparent": {
+     "file": "calton/stipple/calton_stipple_transparent.svg",
+     "gzip_kb": 35.2
+    },
+    "station": {
+     "file": "calton/stipple/calton_stipple_station.svg",
+     "gzip_kb": 35.2
+    },
+    "ink": {
+     "file": "calton/stipple/calton_stipple_ink.svg",
+     "gzip_kb": 35.2
+    },
+    "red": {
+     "file": "calton/stipple/calton_stipple_red.svg",
+     "gzip_kb": 35.2
+    },
+    "yellow": {
+     "file": "calton/stipple/calton_stipple_yellow.svg",
+     "gzip_kb": 35.2
+    },
+    "sepia": {
+     "file": "calton/stipple/calton_stipple_sepia.svg",
+     "gzip_kb": 35.2
+    },
+    "transparent_dark": {
+     "file": "calton/stipple/calton_stipple_transparent_dark.svg",
+     "gzip_kb": 35.3
+    },
+    "night": {
+     "file": "calton/stipple/calton_stipple_night.svg",
+     "gzip_kb": 35.3
+    },
+    "chalk": {
+     "file": "calton/stipple/calton_stipple_chalk.svg",
+     "gzip_kb": 35.3
+    },
+    "_viewbox": [
+     800.0,
+     602.0
+    ]
+   }
+  },
+  "laugh": {
+   "_source": {
+    "photo": "laugh_corridor_outpaint.jpg",
+    "mask": "laugh_corridor_outpaint.mask.png",
+    "outpaint": true
+   },
+   "engraving": {
+    "themable": {
+     "file": "laugh/engraving/laugh_engraving_themable.svg",
+     "gzip_kb": 18.6
+    },
+    "transparent": {
+     "file": "laugh/engraving/laugh_engraving_transparent.svg",
+     "gzip_kb": 18.6
+    },
+    "station": {
+     "file": "laugh/engraving/laugh_engraving_station.svg",
+     "gzip_kb": 18.6
+    },
+    "ink": {
+     "file": "laugh/engraving/laugh_engraving_ink.svg",
+     "gzip_kb": 18.6
+    },
+    "red": {
+     "file": "laugh/engraving/laugh_engraving_red.svg",
+     "gzip_kb": 18.6
+    },
+    "yellow": {
+     "file": "laugh/engraving/laugh_engraving_yellow.svg",
+     "gzip_kb": 18.6
+    },
+    "sepia": {
+     "file": "laugh/engraving/laugh_engraving_sepia.svg",
+     "gzip_kb": 18.6
+    },
+    "transparent_dark": {
+     "file": "laugh/engraving/laugh_engraving_transparent_dark.svg",
+     "gzip_kb": 18.9
+    },
+    "night": {
+     "file": "laugh/engraving/laugh_engraving_night.svg",
+     "gzip_kb": 18.9
+    },
+    "chalk": {
+     "file": "laugh/engraving/laugh_engraving_chalk.svg",
+     "gzip_kb": 18.9
+    },
+    "_viewbox": [
+     1000.0,
+     840.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_themable.svg",
+     "gzip_kb": 22.8
+    },
+    "transparent": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_transparent.svg",
+     "gzip_kb": 22.8
+    },
+    "station": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_station.svg",
+     "gzip_kb": 22.8
+    },
+    "ink": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_ink.svg",
+     "gzip_kb": 22.8
+    },
+    "red": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_red.svg",
+     "gzip_kb": 22.8
+    },
+    "yellow": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_yellow.svg",
+     "gzip_kb": 22.8
+    },
+    "sepia": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_sepia.svg",
+     "gzip_kb": 22.8
+    },
+    "transparent_dark": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 25.8
+    },
+    "night": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_night.svg",
+     "gzip_kb": 25.8
+    },
+    "chalk": {
+     "file": "laugh/engraving_scene/laugh_engraving_scene_chalk.svg",
+     "gzip_kb": 25.8
+    },
+    "_viewbox": [
+     1000.0,
+     840.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_themable.svg",
+     "gzip_kb": 17.1
+    },
+    "transparent": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_transparent.svg",
+     "gzip_kb": 17.1
+    },
+    "station": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_station.svg",
+     "gzip_kb": 17.1
+    },
+    "ink": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_ink.svg",
+     "gzip_kb": 17.1
+    },
+    "red": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_red.svg",
+     "gzip_kb": 17.1
+    },
+    "yellow": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_yellow.svg",
+     "gzip_kb": 17.1
+    },
+    "sepia": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_sepia.svg",
+     "gzip_kb": 17.1
+    },
+    "transparent_dark": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 17.4
+    },
+    "night": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_night.svg",
+     "gzip_kb": 17.4
+    },
+    "chalk": {
+     "file": "laugh/engraving_bold/laugh_engraving_bold_chalk.svg",
+     "gzip_kb": 17.4
+    },
+    "_viewbox": [
+     1000.0,
+     840.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "laugh/halftone/laugh_halftone_themable.svg",
+     "gzip_kb": 27.3
+    },
+    "transparent": {
+     "file": "laugh/halftone/laugh_halftone_transparent.svg",
+     "gzip_kb": 27.2
+    },
+    "station": {
+     "file": "laugh/halftone/laugh_halftone_station.svg",
+     "gzip_kb": 27.2
+    },
+    "ink": {
+     "file": "laugh/halftone/laugh_halftone_ink.svg",
+     "gzip_kb": 27.2
+    },
+    "red": {
+     "file": "laugh/halftone/laugh_halftone_red.svg",
+     "gzip_kb": 27.2
+    },
+    "yellow": {
+     "file": "laugh/halftone/laugh_halftone_yellow.svg",
+     "gzip_kb": 27.2
+    },
+    "sepia": {
+     "file": "laugh/halftone/laugh_halftone_sepia.svg",
+     "gzip_kb": 27.2
+    },
+    "transparent_dark": {
+     "file": "laugh/halftone/laugh_halftone_transparent_dark.svg",
+     "gzip_kb": 27.7
+    },
+    "night": {
+     "file": "laugh/halftone/laugh_halftone_night.svg",
+     "gzip_kb": 27.7
+    },
+    "chalk": {
+     "file": "laugh/halftone/laugh_halftone_chalk.svg",
+     "gzip_kb": 27.7
+    },
+    "_viewbox": [
+     1000.0,
+     840.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "laugh/stipple/laugh_stipple_themable.svg",
+     "gzip_kb": 35.4
+    },
+    "transparent": {
+     "file": "laugh/stipple/laugh_stipple_transparent.svg",
+     "gzip_kb": 35.4
+    },
+    "station": {
+     "file": "laugh/stipple/laugh_stipple_station.svg",
+     "gzip_kb": 35.4
+    },
+    "ink": {
+     "file": "laugh/stipple/laugh_stipple_ink.svg",
+     "gzip_kb": 35.3
+    },
+    "red": {
+     "file": "laugh/stipple/laugh_stipple_red.svg",
+     "gzip_kb": 35.4
+    },
+    "yellow": {
+     "file": "laugh/stipple/laugh_stipple_yellow.svg",
+     "gzip_kb": 35.3
+    },
+    "sepia": {
+     "file": "laugh/stipple/laugh_stipple_sepia.svg",
+     "gzip_kb": 35.4
+    },
+    "transparent_dark": {
+     "file": "laugh/stipple/laugh_stipple_transparent_dark.svg",
+     "gzip_kb": 36.7
+    },
+    "night": {
+     "file": "laugh/stipple/laugh_stipple_night.svg",
+     "gzip_kb": 36.6
+    },
+    "chalk": {
+     "file": "laugh/stipple/laugh_stipple_chalk.svg",
+     "gzip_kb": 36.6
+    },
+    "_viewbox": [
+     800.0,
+     672.0
+    ]
+   }
+  },
+  "pout": {
+   "_source": {
+    "photo": "t_pout.jpg",
+    "mask": "t_pout.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "pout/engraving/pout_engraving_themable.svg",
+     "gzip_kb": 16.9
+    },
+    "transparent": {
+     "file": "pout/engraving/pout_engraving_transparent.svg",
+     "gzip_kb": 16.9
+    },
+    "station": {
+     "file": "pout/engraving/pout_engraving_station.svg",
+     "gzip_kb": 16.9
+    },
+    "ink": {
+     "file": "pout/engraving/pout_engraving_ink.svg",
+     "gzip_kb": 16.9
+    },
+    "red": {
+     "file": "pout/engraving/pout_engraving_red.svg",
+     "gzip_kb": 16.9
+    },
+    "yellow": {
+     "file": "pout/engraving/pout_engraving_yellow.svg",
+     "gzip_kb": 16.9
+    },
+    "sepia": {
+     "file": "pout/engraving/pout_engraving_sepia.svg",
+     "gzip_kb": 16.9
+    },
+    "transparent_dark": {
+     "file": "pout/engraving/pout_engraving_transparent_dark.svg",
+     "gzip_kb": 13.3
+    },
+    "night": {
+     "file": "pout/engraving/pout_engraving_night.svg",
+     "gzip_kb": 13.3
+    },
+    "chalk": {
+     "file": "pout/engraving/pout_engraving_chalk.svg",
+     "gzip_kb": 13.3
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "pout/engraving_scene/pout_engraving_scene_themable.svg",
+     "gzip_kb": 19.1
+    },
+    "transparent": {
+     "file": "pout/engraving_scene/pout_engraving_scene_transparent.svg",
+     "gzip_kb": 19.0
+    },
+    "station": {
+     "file": "pout/engraving_scene/pout_engraving_scene_station.svg",
+     "gzip_kb": 19.0
+    },
+    "ink": {
+     "file": "pout/engraving_scene/pout_engraving_scene_ink.svg",
+     "gzip_kb": 19.0
+    },
+    "red": {
+     "file": "pout/engraving_scene/pout_engraving_scene_red.svg",
+     "gzip_kb": 19.0
+    },
+    "yellow": {
+     "file": "pout/engraving_scene/pout_engraving_scene_yellow.svg",
+     "gzip_kb": 19.0
+    },
+    "sepia": {
+     "file": "pout/engraving_scene/pout_engraving_scene_sepia.svg",
+     "gzip_kb": 19.0
+    },
+    "transparent_dark": {
+     "file": "pout/engraving_scene/pout_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 15.1
+    },
+    "night": {
+     "file": "pout/engraving_scene/pout_engraving_scene_night.svg",
+     "gzip_kb": 15.1
+    },
+    "chalk": {
+     "file": "pout/engraving_scene/pout_engraving_scene_chalk.svg",
+     "gzip_kb": 15.1
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "pout/engraving_bold/pout_engraving_bold_themable.svg",
+     "gzip_kb": 13.5
+    },
+    "transparent": {
+     "file": "pout/engraving_bold/pout_engraving_bold_transparent.svg",
+     "gzip_kb": 13.5
+    },
+    "station": {
+     "file": "pout/engraving_bold/pout_engraving_bold_station.svg",
+     "gzip_kb": 13.5
+    },
+    "ink": {
+     "file": "pout/engraving_bold/pout_engraving_bold_ink.svg",
+     "gzip_kb": 13.5
+    },
+    "red": {
+     "file": "pout/engraving_bold/pout_engraving_bold_red.svg",
+     "gzip_kb": 13.5
+    },
+    "yellow": {
+     "file": "pout/engraving_bold/pout_engraving_bold_yellow.svg",
+     "gzip_kb": 13.5
+    },
+    "sepia": {
+     "file": "pout/engraving_bold/pout_engraving_bold_sepia.svg",
+     "gzip_kb": 13.5
+    },
+    "transparent_dark": {
+     "file": "pout/engraving_bold/pout_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 10.9
+    },
+    "night": {
+     "file": "pout/engraving_bold/pout_engraving_bold_night.svg",
+     "gzip_kb": 10.9
+    },
+    "chalk": {
+     "file": "pout/engraving_bold/pout_engraving_bold_chalk.svg",
+     "gzip_kb": 10.9
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "pout/halftone/pout_halftone_themable.svg",
+     "gzip_kb": 12.8
+    },
+    "transparent": {
+     "file": "pout/halftone/pout_halftone_transparent.svg",
+     "gzip_kb": 12.8
+    },
+    "station": {
+     "file": "pout/halftone/pout_halftone_station.svg",
+     "gzip_kb": 12.8
+    },
+    "ink": {
+     "file": "pout/halftone/pout_halftone_ink.svg",
+     "gzip_kb": 12.7
+    },
+    "red": {
+     "file": "pout/halftone/pout_halftone_red.svg",
+     "gzip_kb": 12.8
+    },
+    "yellow": {
+     "file": "pout/halftone/pout_halftone_yellow.svg",
+     "gzip_kb": 12.8
+    },
+    "sepia": {
+     "file": "pout/halftone/pout_halftone_sepia.svg",
+     "gzip_kb": 12.8
+    },
+    "transparent_dark": {
+     "file": "pout/halftone/pout_halftone_transparent_dark.svg",
+     "gzip_kb": 12.5
+    },
+    "night": {
+     "file": "pout/halftone/pout_halftone_night.svg",
+     "gzip_kb": 12.5
+    },
+    "chalk": {
+     "file": "pout/halftone/pout_halftone_chalk.svg",
+     "gzip_kb": 12.5
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "pout/stipple/pout_stipple_themable.svg",
+     "gzip_kb": 39.1
+    },
+    "transparent": {
+     "file": "pout/stipple/pout_stipple_transparent.svg",
+     "gzip_kb": 39.0
+    },
+    "station": {
+     "file": "pout/stipple/pout_stipple_station.svg",
+     "gzip_kb": 39.0
+    },
+    "ink": {
+     "file": "pout/stipple/pout_stipple_ink.svg",
+     "gzip_kb": 39.0
+    },
+    "red": {
+     "file": "pout/stipple/pout_stipple_red.svg",
+     "gzip_kb": 39.0
+    },
+    "yellow": {
+     "file": "pout/stipple/pout_stipple_yellow.svg",
+     "gzip_kb": 39.0
+    },
+    "sepia": {
+     "file": "pout/stipple/pout_stipple_sepia.svg",
+     "gzip_kb": 39.0
+    },
+    "transparent_dark": {
+     "file": "pout/stipple/pout_stipple_transparent_dark.svg",
+     "gzip_kb": 37.8
+    },
+    "night": {
+     "file": "pout/stipple/pout_stipple_night.svg",
+     "gzip_kb": 37.8
+    },
+    "chalk": {
+     "file": "pout/stipple/pout_stipple_chalk.svg",
+     "gzip_kb": 37.8
+    },
+    "_viewbox": [
+     800.0,
+     1065.0
+    ]
+   }
+  },
+  "eyes": {
+   "_source": {
+    "photo": "t_eyes.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "eyes/engraving/eyes_engraving_themable.svg",
+     "gzip_kb": 24.8
+    },
+    "transparent": {
+     "file": "eyes/engraving/eyes_engraving_transparent.svg",
+     "gzip_kb": 24.7
+    },
+    "station": {
+     "file": "eyes/engraving/eyes_engraving_station.svg",
+     "gzip_kb": 24.7
+    },
+    "ink": {
+     "file": "eyes/engraving/eyes_engraving_ink.svg",
+     "gzip_kb": 24.7
+    },
+    "red": {
+     "file": "eyes/engraving/eyes_engraving_red.svg",
+     "gzip_kb": 24.7
+    },
+    "yellow": {
+     "file": "eyes/engraving/eyes_engraving_yellow.svg",
+     "gzip_kb": 24.7
+    },
+    "sepia": {
+     "file": "eyes/engraving/eyes_engraving_sepia.svg",
+     "gzip_kb": 24.7
+    },
+    "transparent_dark": {
+     "file": "eyes/engraving/eyes_engraving_transparent_dark.svg",
+     "gzip_kb": 24.6
+    },
+    "night": {
+     "file": "eyes/engraving/eyes_engraving_night.svg",
+     "gzip_kb": 24.6
+    },
+    "chalk": {
+     "file": "eyes/engraving/eyes_engraving_chalk.svg",
+     "gzip_kb": 24.6
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_themable.svg",
+     "gzip_kb": 26.4
+    },
+    "transparent": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_transparent.svg",
+     "gzip_kb": 26.4
+    },
+    "station": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_station.svg",
+     "gzip_kb": 26.4
+    },
+    "ink": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_ink.svg",
+     "gzip_kb": 26.4
+    },
+    "red": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_red.svg",
+     "gzip_kb": 26.4
+    },
+    "yellow": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_yellow.svg",
+     "gzip_kb": 26.4
+    },
+    "sepia": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_sepia.svg",
+     "gzip_kb": 26.4
+    },
+    "transparent_dark": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 26.0
+    },
+    "night": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_night.svg",
+     "gzip_kb": 26.0
+    },
+    "chalk": {
+     "file": "eyes/engraving_scene/eyes_engraving_scene_chalk.svg",
+     "gzip_kb": 26.0
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_themable.svg",
+     "gzip_kb": 19.2
+    },
+    "transparent": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_transparent.svg",
+     "gzip_kb": 19.1
+    },
+    "station": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_station.svg",
+     "gzip_kb": 19.1
+    },
+    "ink": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_ink.svg",
+     "gzip_kb": 19.1
+    },
+    "red": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_red.svg",
+     "gzip_kb": 19.1
+    },
+    "yellow": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_yellow.svg",
+     "gzip_kb": 19.1
+    },
+    "sepia": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_sepia.svg",
+     "gzip_kb": 19.1
+    },
+    "transparent_dark": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 18.8
+    },
+    "night": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_night.svg",
+     "gzip_kb": 18.8
+    },
+    "chalk": {
+     "file": "eyes/engraving_bold/eyes_engraving_bold_chalk.svg",
+     "gzip_kb": 18.8
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "eyes/halftone/eyes_halftone_themable.svg",
+     "gzip_kb": 14.5
+    },
+    "transparent": {
+     "file": "eyes/halftone/eyes_halftone_transparent.svg",
+     "gzip_kb": 14.5
+    },
+    "station": {
+     "file": "eyes/halftone/eyes_halftone_station.svg",
+     "gzip_kb": 14.5
+    },
+    "ink": {
+     "file": "eyes/halftone/eyes_halftone_ink.svg",
+     "gzip_kb": 14.5
+    },
+    "red": {
+     "file": "eyes/halftone/eyes_halftone_red.svg",
+     "gzip_kb": 14.5
+    },
+    "yellow": {
+     "file": "eyes/halftone/eyes_halftone_yellow.svg",
+     "gzip_kb": 14.5
+    },
+    "sepia": {
+     "file": "eyes/halftone/eyes_halftone_sepia.svg",
+     "gzip_kb": 14.5
+    },
+    "transparent_dark": {
+     "file": "eyes/halftone/eyes_halftone_transparent_dark.svg",
+     "gzip_kb": 14.3
+    },
+    "night": {
+     "file": "eyes/halftone/eyes_halftone_night.svg",
+     "gzip_kb": 14.3
+    },
+    "chalk": {
+     "file": "eyes/halftone/eyes_halftone_chalk.svg",
+     "gzip_kb": 14.3
+    },
+    "_viewbox": [
+     1000.0,
+     1331.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "eyes/stipple/eyes_stipple_themable.svg",
+     "gzip_kb": 38.4
+    },
+    "transparent": {
+     "file": "eyes/stipple/eyes_stipple_transparent.svg",
+     "gzip_kb": 38.4
+    },
+    "station": {
+     "file": "eyes/stipple/eyes_stipple_station.svg",
+     "gzip_kb": 38.4
+    },
+    "ink": {
+     "file": "eyes/stipple/eyes_stipple_ink.svg",
+     "gzip_kb": 38.4
+    },
+    "red": {
+     "file": "eyes/stipple/eyes_stipple_red.svg",
+     "gzip_kb": 38.4
+    },
+    "yellow": {
+     "file": "eyes/stipple/eyes_stipple_yellow.svg",
+     "gzip_kb": 38.4
+    },
+    "sepia": {
+     "file": "eyes/stipple/eyes_stipple_sepia.svg",
+     "gzip_kb": 38.4
+    },
+    "transparent_dark": {
+     "file": "eyes/stipple/eyes_stipple_transparent_dark.svg",
+     "gzip_kb": 39.3
+    },
+    "night": {
+     "file": "eyes/stipple/eyes_stipple_night.svg",
+     "gzip_kb": 39.3
+    },
+    "chalk": {
+     "file": "eyes/stipple/eyes_stipple_chalk.svg",
+     "gzip_kb": 39.3
+    },
+    "_viewbox": [
+     800.0,
+     1065.0
+    ]
+   }
+  },
+  "hood": {
+   "_source": {
+    "photo": "t_hood.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "hood/engraving/hood_engraving_themable.svg",
+     "gzip_kb": 15.6
+    },
+    "transparent": {
+     "file": "hood/engraving/hood_engraving_transparent.svg",
+     "gzip_kb": 15.5
+    },
+    "station": {
+     "file": "hood/engraving/hood_engraving_station.svg",
+     "gzip_kb": 15.5
+    },
+    "ink": {
+     "file": "hood/engraving/hood_engraving_ink.svg",
+     "gzip_kb": 15.5
+    },
+    "red": {
+     "file": "hood/engraving/hood_engraving_red.svg",
+     "gzip_kb": 15.5
+    },
+    "yellow": {
+     "file": "hood/engraving/hood_engraving_yellow.svg",
+     "gzip_kb": 15.5
+    },
+    "sepia": {
+     "file": "hood/engraving/hood_engraving_sepia.svg",
+     "gzip_kb": 15.5
+    },
+    "transparent_dark": {
+     "file": "hood/engraving/hood_engraving_transparent_dark.svg",
+     "gzip_kb": 17.5
+    },
+    "night": {
+     "file": "hood/engraving/hood_engraving_night.svg",
+     "gzip_kb": 17.5
+    },
+    "chalk": {
+     "file": "hood/engraving/hood_engraving_chalk.svg",
+     "gzip_kb": 17.5
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "hood/engraving_scene/hood_engraving_scene_themable.svg",
+     "gzip_kb": 20.5
+    },
+    "transparent": {
+     "file": "hood/engraving_scene/hood_engraving_scene_transparent.svg",
+     "gzip_kb": 20.5
+    },
+    "station": {
+     "file": "hood/engraving_scene/hood_engraving_scene_station.svg",
+     "gzip_kb": 20.5
+    },
+    "ink": {
+     "file": "hood/engraving_scene/hood_engraving_scene_ink.svg",
+     "gzip_kb": 20.5
+    },
+    "red": {
+     "file": "hood/engraving_scene/hood_engraving_scene_red.svg",
+     "gzip_kb": 20.5
+    },
+    "yellow": {
+     "file": "hood/engraving_scene/hood_engraving_scene_yellow.svg",
+     "gzip_kb": 20.5
+    },
+    "sepia": {
+     "file": "hood/engraving_scene/hood_engraving_scene_sepia.svg",
+     "gzip_kb": 20.5
+    },
+    "transparent_dark": {
+     "file": "hood/engraving_scene/hood_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 22.2
+    },
+    "night": {
+     "file": "hood/engraving_scene/hood_engraving_scene_night.svg",
+     "gzip_kb": 22.2
+    },
+    "chalk": {
+     "file": "hood/engraving_scene/hood_engraving_scene_chalk.svg",
+     "gzip_kb": 22.2
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "hood/engraving_bold/hood_engraving_bold_themable.svg",
+     "gzip_kb": 13.7
+    },
+    "transparent": {
+     "file": "hood/engraving_bold/hood_engraving_bold_transparent.svg",
+     "gzip_kb": 13.7
+    },
+    "station": {
+     "file": "hood/engraving_bold/hood_engraving_bold_station.svg",
+     "gzip_kb": 13.7
+    },
+    "ink": {
+     "file": "hood/engraving_bold/hood_engraving_bold_ink.svg",
+     "gzip_kb": 13.7
+    },
+    "red": {
+     "file": "hood/engraving_bold/hood_engraving_bold_red.svg",
+     "gzip_kb": 13.7
+    },
+    "yellow": {
+     "file": "hood/engraving_bold/hood_engraving_bold_yellow.svg",
+     "gzip_kb": 13.7
+    },
+    "sepia": {
+     "file": "hood/engraving_bold/hood_engraving_bold_sepia.svg",
+     "gzip_kb": 13.7
+    },
+    "transparent_dark": {
+     "file": "hood/engraving_bold/hood_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 15.0
+    },
+    "night": {
+     "file": "hood/engraving_bold/hood_engraving_bold_night.svg",
+     "gzip_kb": 15.0
+    },
+    "chalk": {
+     "file": "hood/engraving_bold/hood_engraving_bold_chalk.svg",
+     "gzip_kb": 15.0
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "hood/halftone/hood_halftone_themable.svg",
+     "gzip_kb": 7.1
+    },
+    "transparent": {
+     "file": "hood/halftone/hood_halftone_transparent.svg",
+     "gzip_kb": 7.0
+    },
+    "station": {
+     "file": "hood/halftone/hood_halftone_station.svg",
+     "gzip_kb": 7.0
+    },
+    "ink": {
+     "file": "hood/halftone/hood_halftone_ink.svg",
+     "gzip_kb": 7.0
+    },
+    "red": {
+     "file": "hood/halftone/hood_halftone_red.svg",
+     "gzip_kb": 7.0
+    },
+    "yellow": {
+     "file": "hood/halftone/hood_halftone_yellow.svg",
+     "gzip_kb": 7.0
+    },
+    "sepia": {
+     "file": "hood/halftone/hood_halftone_sepia.svg",
+     "gzip_kb": 7.0
+    },
+    "transparent_dark": {
+     "file": "hood/halftone/hood_halftone_transparent_dark.svg",
+     "gzip_kb": 7.0
+    },
+    "night": {
+     "file": "hood/halftone/hood_halftone_night.svg",
+     "gzip_kb": 7.0
+    },
+    "chalk": {
+     "file": "hood/halftone/hood_halftone_chalk.svg",
+     "gzip_kb": 7.0
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "hood/stipple/hood_stipple_themable.svg",
+     "gzip_kb": 36.4
+    },
+    "transparent": {
+     "file": "hood/stipple/hood_stipple_transparent.svg",
+     "gzip_kb": 36.4
+    },
+    "station": {
+     "file": "hood/stipple/hood_stipple_station.svg",
+     "gzip_kb": 36.4
+    },
+    "ink": {
+     "file": "hood/stipple/hood_stipple_ink.svg",
+     "gzip_kb": 36.4
+    },
+    "red": {
+     "file": "hood/stipple/hood_stipple_red.svg",
+     "gzip_kb": 36.4
+    },
+    "yellow": {
+     "file": "hood/stipple/hood_stipple_yellow.svg",
+     "gzip_kb": 36.4
+    },
+    "sepia": {
+     "file": "hood/stipple/hood_stipple_sepia.svg",
+     "gzip_kb": 36.4
+    },
+    "transparent_dark": {
+     "file": "hood/stipple/hood_stipple_transparent_dark.svg",
+     "gzip_kb": 37.3
+    },
+    "night": {
+     "file": "hood/stipple/hood_stipple_night.svg",
+     "gzip_kb": 37.3
+    },
+    "chalk": {
+     "file": "hood/stipple/hood_stipple_chalk.svg",
+     "gzip_kb": 37.3
+    },
+    "_viewbox": [
+     800.0,
+     600.0
+    ]
+   }
+  },
+  "labcoat": {
+   "_source": {
+    "photo": "t_labcoat.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "labcoat/engraving/labcoat_engraving_themable.svg",
+     "gzip_kb": 17.2
+    },
+    "transparent": {
+     "file": "labcoat/engraving/labcoat_engraving_transparent.svg",
+     "gzip_kb": 17.2
+    },
+    "station": {
+     "file": "labcoat/engraving/labcoat_engraving_station.svg",
+     "gzip_kb": 17.2
+    },
+    "ink": {
+     "file": "labcoat/engraving/labcoat_engraving_ink.svg",
+     "gzip_kb": 17.2
+    },
+    "red": {
+     "file": "labcoat/engraving/labcoat_engraving_red.svg",
+     "gzip_kb": 17.2
+    },
+    "yellow": {
+     "file": "labcoat/engraving/labcoat_engraving_yellow.svg",
+     "gzip_kb": 17.2
+    },
+    "sepia": {
+     "file": "labcoat/engraving/labcoat_engraving_sepia.svg",
+     "gzip_kb": 17.2
+    },
+    "transparent_dark": {
+     "file": "labcoat/engraving/labcoat_engraving_transparent_dark.svg",
+     "gzip_kb": 19.0
+    },
+    "night": {
+     "file": "labcoat/engraving/labcoat_engraving_night.svg",
+     "gzip_kb": 19.0
+    },
+    "chalk": {
+     "file": "labcoat/engraving/labcoat_engraving_chalk.svg",
+     "gzip_kb": 19.0
+    },
+    "_viewbox": [
+     1000.0,
+     1250.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_themable.svg",
+     "gzip_kb": 29.3
+    },
+    "transparent": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_transparent.svg",
+     "gzip_kb": 29.3
+    },
+    "station": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_station.svg",
+     "gzip_kb": 29.3
+    },
+    "ink": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_ink.svg",
+     "gzip_kb": 29.3
+    },
+    "red": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_red.svg",
+     "gzip_kb": 29.3
+    },
+    "yellow": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_yellow.svg",
+     "gzip_kb": 29.3
+    },
+    "sepia": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_sepia.svg",
+     "gzip_kb": 29.3
+    },
+    "transparent_dark": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 31.3
+    },
+    "night": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_night.svg",
+     "gzip_kb": 31.3
+    },
+    "chalk": {
+     "file": "labcoat/engraving_scene/labcoat_engraving_scene_chalk.svg",
+     "gzip_kb": 31.3
+    },
+    "_viewbox": [
+     1000.0,
+     1250.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_themable.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_transparent.svg",
+     "gzip_kb": 15.2
+    },
+    "station": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_station.svg",
+     "gzip_kb": 15.2
+    },
+    "ink": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_ink.svg",
+     "gzip_kb": 15.2
+    },
+    "red": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_red.svg",
+     "gzip_kb": 15.2
+    },
+    "yellow": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_yellow.svg",
+     "gzip_kb": 15.2
+    },
+    "sepia": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_sepia.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent_dark": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 16.4
+    },
+    "night": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_night.svg",
+     "gzip_kb": 16.4
+    },
+    "chalk": {
+     "file": "labcoat/engraving_bold/labcoat_engraving_bold_chalk.svg",
+     "gzip_kb": 16.4
+    },
+    "_viewbox": [
+     1000.0,
+     1250.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "labcoat/halftone/labcoat_halftone_themable.svg",
+     "gzip_kb": 22.2
+    },
+    "transparent": {
+     "file": "labcoat/halftone/labcoat_halftone_transparent.svg",
+     "gzip_kb": 22.2
+    },
+    "station": {
+     "file": "labcoat/halftone/labcoat_halftone_station.svg",
+     "gzip_kb": 22.2
+    },
+    "ink": {
+     "file": "labcoat/halftone/labcoat_halftone_ink.svg",
+     "gzip_kb": 22.2
+    },
+    "red": {
+     "file": "labcoat/halftone/labcoat_halftone_red.svg",
+     "gzip_kb": 22.2
+    },
+    "yellow": {
+     "file": "labcoat/halftone/labcoat_halftone_yellow.svg",
+     "gzip_kb": 22.2
+    },
+    "sepia": {
+     "file": "labcoat/halftone/labcoat_halftone_sepia.svg",
+     "gzip_kb": 22.2
+    },
+    "transparent_dark": {
+     "file": "labcoat/halftone/labcoat_halftone_transparent_dark.svg",
+     "gzip_kb": 22.0
+    },
+    "night": {
+     "file": "labcoat/halftone/labcoat_halftone_night.svg",
+     "gzip_kb": 22.0
+    },
+    "chalk": {
+     "file": "labcoat/halftone/labcoat_halftone_chalk.svg",
+     "gzip_kb": 22.0
+    },
+    "_viewbox": [
+     1000.0,
+     1250.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "labcoat/stipple/labcoat_stipple_themable.svg",
+     "gzip_kb": 35.6
+    },
+    "transparent": {
+     "file": "labcoat/stipple/labcoat_stipple_transparent.svg",
+     "gzip_kb": 35.6
+    },
+    "station": {
+     "file": "labcoat/stipple/labcoat_stipple_station.svg",
+     "gzip_kb": 35.6
+    },
+    "ink": {
+     "file": "labcoat/stipple/labcoat_stipple_ink.svg",
+     "gzip_kb": 35.5
+    },
+    "red": {
+     "file": "labcoat/stipple/labcoat_stipple_red.svg",
+     "gzip_kb": 35.6
+    },
+    "yellow": {
+     "file": "labcoat/stipple/labcoat_stipple_yellow.svg",
+     "gzip_kb": 35.6
+    },
+    "sepia": {
+     "file": "labcoat/stipple/labcoat_stipple_sepia.svg",
+     "gzip_kb": 35.6
+    },
+    "transparent_dark": {
+     "file": "labcoat/stipple/labcoat_stipple_transparent_dark.svg",
+     "gzip_kb": 36.7
+    },
+    "night": {
+     "file": "labcoat/stipple/labcoat_stipple_night.svg",
+     "gzip_kb": 36.7
+    },
+    "chalk": {
+     "file": "labcoat/stipple/labcoat_stipple_chalk.svg",
+     "gzip_kb": 36.7
+    },
+    "_viewbox": [
+     800.0,
+     1000.0
+    ]
+   }
+  },
+  "shrine": {
+   "_source": {
+    "photo": "t_shrine_outpaint.jpg",
+    "mask": "t_shrine_outpaint.mask.png",
+    "outpaint": true
+   },
+   "engraving": {
+    "themable": {
+     "file": "shrine/engraving/shrine_engraving_themable.svg",
+     "gzip_kb": 20.4
+    },
+    "transparent": {
+     "file": "shrine/engraving/shrine_engraving_transparent.svg",
+     "gzip_kb": 20.4
+    },
+    "station": {
+     "file": "shrine/engraving/shrine_engraving_station.svg",
+     "gzip_kb": 20.4
+    },
+    "ink": {
+     "file": "shrine/engraving/shrine_engraving_ink.svg",
+     "gzip_kb": 20.4
+    },
+    "red": {
+     "file": "shrine/engraving/shrine_engraving_red.svg",
+     "gzip_kb": 20.4
+    },
+    "yellow": {
+     "file": "shrine/engraving/shrine_engraving_yellow.svg",
+     "gzip_kb": 20.4
+    },
+    "sepia": {
+     "file": "shrine/engraving/shrine_engraving_sepia.svg",
+     "gzip_kb": 20.4
+    },
+    "transparent_dark": {
+     "file": "shrine/engraving/shrine_engraving_transparent_dark.svg",
+     "gzip_kb": 18.1
+    },
+    "night": {
+     "file": "shrine/engraving/shrine_engraving_night.svg",
+     "gzip_kb": 18.1
+    },
+    "chalk": {
+     "file": "shrine/engraving/shrine_engraving_chalk.svg",
+     "gzip_kb": 18.1
+    },
+    "_viewbox": [
+     1000.0,
+     1467.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_themable.svg",
+     "gzip_kb": 38.3
+    },
+    "transparent": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_transparent.svg",
+     "gzip_kb": 38.3
+    },
+    "station": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_station.svg",
+     "gzip_kb": 38.3
+    },
+    "ink": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_ink.svg",
+     "gzip_kb": 38.3
+    },
+    "red": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_red.svg",
+     "gzip_kb": 38.3
+    },
+    "yellow": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_yellow.svg",
+     "gzip_kb": 38.3
+    },
+    "sepia": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_sepia.svg",
+     "gzip_kb": 38.3
+    },
+    "transparent_dark": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 38.8
+    },
+    "night": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_night.svg",
+     "gzip_kb": 38.8
+    },
+    "chalk": {
+     "file": "shrine/engraving_scene/shrine_engraving_scene_chalk.svg",
+     "gzip_kb": 38.8
+    },
+    "_viewbox": [
+     1000.0,
+     1467.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_themable.svg",
+     "gzip_kb": 18.2
+    },
+    "transparent": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_transparent.svg",
+     "gzip_kb": 18.1
+    },
+    "station": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_station.svg",
+     "gzip_kb": 18.1
+    },
+    "ink": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_ink.svg",
+     "gzip_kb": 18.1
+    },
+    "red": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_red.svg",
+     "gzip_kb": 18.1
+    },
+    "yellow": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_yellow.svg",
+     "gzip_kb": 18.1
+    },
+    "sepia": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_sepia.svg",
+     "gzip_kb": 18.1
+    },
+    "transparent_dark": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 14.5
+    },
+    "night": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_night.svg",
+     "gzip_kb": 14.4
+    },
+    "chalk": {
+     "file": "shrine/engraving_bold/shrine_engraving_bold_chalk.svg",
+     "gzip_kb": 14.4
+    },
+    "_viewbox": [
+     1000.0,
+     1467.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "shrine/halftone/shrine_halftone_themable.svg",
+     "gzip_kb": 29.6
+    },
+    "transparent": {
+     "file": "shrine/halftone/shrine_halftone_transparent.svg",
+     "gzip_kb": 29.6
+    },
+    "station": {
+     "file": "shrine/halftone/shrine_halftone_station.svg",
+     "gzip_kb": 29.6
+    },
+    "ink": {
+     "file": "shrine/halftone/shrine_halftone_ink.svg",
+     "gzip_kb": 29.6
+    },
+    "red": {
+     "file": "shrine/halftone/shrine_halftone_red.svg",
+     "gzip_kb": 29.6
+    },
+    "yellow": {
+     "file": "shrine/halftone/shrine_halftone_yellow.svg",
+     "gzip_kb": 29.6
+    },
+    "sepia": {
+     "file": "shrine/halftone/shrine_halftone_sepia.svg",
+     "gzip_kb": 29.6
+    },
+    "transparent_dark": {
+     "file": "shrine/halftone/shrine_halftone_transparent_dark.svg",
+     "gzip_kb": 29.2
+    },
+    "night": {
+     "file": "shrine/halftone/shrine_halftone_night.svg",
+     "gzip_kb": 29.1
+    },
+    "chalk": {
+     "file": "shrine/halftone/shrine_halftone_chalk.svg",
+     "gzip_kb": 29.1
+    },
+    "_viewbox": [
+     1000.0,
+     1467.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "shrine/stipple/shrine_stipple_themable.svg",
+     "gzip_kb": 37.5
+    },
+    "transparent": {
+     "file": "shrine/stipple/shrine_stipple_transparent.svg",
+     "gzip_kb": 37.5
+    },
+    "station": {
+     "file": "shrine/stipple/shrine_stipple_station.svg",
+     "gzip_kb": 37.5
+    },
+    "ink": {
+     "file": "shrine/stipple/shrine_stipple_ink.svg",
+     "gzip_kb": 37.5
+    },
+    "red": {
+     "file": "shrine/stipple/shrine_stipple_red.svg",
+     "gzip_kb": 37.5
+    },
+    "yellow": {
+     "file": "shrine/stipple/shrine_stipple_yellow.svg",
+     "gzip_kb": 37.5
+    },
+    "sepia": {
+     "file": "shrine/stipple/shrine_stipple_sepia.svg",
+     "gzip_kb": 37.5
+    },
+    "transparent_dark": {
+     "file": "shrine/stipple/shrine_stipple_transparent_dark.svg",
+     "gzip_kb": 34.5
+    },
+    "night": {
+     "file": "shrine/stipple/shrine_stipple_night.svg",
+     "gzip_kb": 34.5
+    },
+    "chalk": {
+     "file": "shrine/stipple/shrine_stipple_chalk.svg",
+     "gzip_kb": 34.5
+    },
+    "_viewbox": [
+     800.0,
+     1173.0
+    ]
+   }
+  },
+  "boat": {
+   "_source": {
+    "photo": "t_boat.jpg",
+    "mask": "t_boat.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "boat/engraving/boat_engraving_themable.svg",
+     "gzip_kb": 16.4
+    },
+    "transparent": {
+     "file": "boat/engraving/boat_engraving_transparent.svg",
+     "gzip_kb": 16.3
+    },
+    "station": {
+     "file": "boat/engraving/boat_engraving_station.svg",
+     "gzip_kb": 16.3
+    },
+    "ink": {
+     "file": "boat/engraving/boat_engraving_ink.svg",
+     "gzip_kb": 16.3
+    },
+    "red": {
+     "file": "boat/engraving/boat_engraving_red.svg",
+     "gzip_kb": 16.3
+    },
+    "yellow": {
+     "file": "boat/engraving/boat_engraving_yellow.svg",
+     "gzip_kb": 16.3
+    },
+    "sepia": {
+     "file": "boat/engraving/boat_engraving_sepia.svg",
+     "gzip_kb": 16.3
+    },
+    "transparent_dark": {
+     "file": "boat/engraving/boat_engraving_transparent_dark.svg",
+     "gzip_kb": 13.4
+    },
+    "night": {
+     "file": "boat/engraving/boat_engraving_night.svg",
+     "gzip_kb": 13.4
+    },
+    "chalk": {
+     "file": "boat/engraving/boat_engraving_chalk.svg",
+     "gzip_kb": 13.4
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "boat/engraving_scene/boat_engraving_scene_themable.svg",
+     "gzip_kb": 22.3
+    },
+    "transparent": {
+     "file": "boat/engraving_scene/boat_engraving_scene_transparent.svg",
+     "gzip_kb": 22.3
+    },
+    "station": {
+     "file": "boat/engraving_scene/boat_engraving_scene_station.svg",
+     "gzip_kb": 22.3
+    },
+    "ink": {
+     "file": "boat/engraving_scene/boat_engraving_scene_ink.svg",
+     "gzip_kb": 22.3
+    },
+    "red": {
+     "file": "boat/engraving_scene/boat_engraving_scene_red.svg",
+     "gzip_kb": 22.3
+    },
+    "yellow": {
+     "file": "boat/engraving_scene/boat_engraving_scene_yellow.svg",
+     "gzip_kb": 22.3
+    },
+    "sepia": {
+     "file": "boat/engraving_scene/boat_engraving_scene_sepia.svg",
+     "gzip_kb": 22.3
+    },
+    "transparent_dark": {
+     "file": "boat/engraving_scene/boat_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 19.9
+    },
+    "night": {
+     "file": "boat/engraving_scene/boat_engraving_scene_night.svg",
+     "gzip_kb": 19.9
+    },
+    "chalk": {
+     "file": "boat/engraving_scene/boat_engraving_scene_chalk.svg",
+     "gzip_kb": 19.9
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "boat/engraving_bold/boat_engraving_bold_themable.svg",
+     "gzip_kb": 14.3
+    },
+    "transparent": {
+     "file": "boat/engraving_bold/boat_engraving_bold_transparent.svg",
+     "gzip_kb": 14.3
+    },
+    "station": {
+     "file": "boat/engraving_bold/boat_engraving_bold_station.svg",
+     "gzip_kb": 14.3
+    },
+    "ink": {
+     "file": "boat/engraving_bold/boat_engraving_bold_ink.svg",
+     "gzip_kb": 14.3
+    },
+    "red": {
+     "file": "boat/engraving_bold/boat_engraving_bold_red.svg",
+     "gzip_kb": 14.3
+    },
+    "yellow": {
+     "file": "boat/engraving_bold/boat_engraving_bold_yellow.svg",
+     "gzip_kb": 14.3
+    },
+    "sepia": {
+     "file": "boat/engraving_bold/boat_engraving_bold_sepia.svg",
+     "gzip_kb": 14.3
+    },
+    "transparent_dark": {
+     "file": "boat/engraving_bold/boat_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 11.6
+    },
+    "night": {
+     "file": "boat/engraving_bold/boat_engraving_bold_night.svg",
+     "gzip_kb": 11.6
+    },
+    "chalk": {
+     "file": "boat/engraving_bold/boat_engraving_bold_chalk.svg",
+     "gzip_kb": 11.6
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "boat/halftone/boat_halftone_themable.svg",
+     "gzip_kb": 17.7
+    },
+    "transparent": {
+     "file": "boat/halftone/boat_halftone_transparent.svg",
+     "gzip_kb": 17.7
+    },
+    "station": {
+     "file": "boat/halftone/boat_halftone_station.svg",
+     "gzip_kb": 17.7
+    },
+    "ink": {
+     "file": "boat/halftone/boat_halftone_ink.svg",
+     "gzip_kb": 17.7
+    },
+    "red": {
+     "file": "boat/halftone/boat_halftone_red.svg",
+     "gzip_kb": 17.7
+    },
+    "yellow": {
+     "file": "boat/halftone/boat_halftone_yellow.svg",
+     "gzip_kb": 17.7
+    },
+    "sepia": {
+     "file": "boat/halftone/boat_halftone_sepia.svg",
+     "gzip_kb": 17.7
+    },
+    "transparent_dark": {
+     "file": "boat/halftone/boat_halftone_transparent_dark.svg",
+     "gzip_kb": 17.7
+    },
+    "night": {
+     "file": "boat/halftone/boat_halftone_night.svg",
+     "gzip_kb": 17.7
+    },
+    "chalk": {
+     "file": "boat/halftone/boat_halftone_chalk.svg",
+     "gzip_kb": 17.7
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "boat/stipple/boat_stipple_themable.svg",
+     "gzip_kb": 37.2
+    },
+    "transparent": {
+     "file": "boat/stipple/boat_stipple_transparent.svg",
+     "gzip_kb": 37.2
+    },
+    "station": {
+     "file": "boat/stipple/boat_stipple_station.svg",
+     "gzip_kb": 37.2
+    },
+    "ink": {
+     "file": "boat/stipple/boat_stipple_ink.svg",
+     "gzip_kb": 37.2
+    },
+    "red": {
+     "file": "boat/stipple/boat_stipple_red.svg",
+     "gzip_kb": 37.2
+    },
+    "yellow": {
+     "file": "boat/stipple/boat_stipple_yellow.svg",
+     "gzip_kb": 37.2
+    },
+    "sepia": {
+     "file": "boat/stipple/boat_stipple_sepia.svg",
+     "gzip_kb": 37.2
+    },
+    "transparent_dark": {
+     "file": "boat/stipple/boat_stipple_transparent_dark.svg",
+     "gzip_kb": 34.7
+    },
+    "night": {
+     "file": "boat/stipple/boat_stipple_night.svg",
+     "gzip_kb": 34.7
+    },
+    "chalk": {
+     "file": "boat/stipple/boat_stipple_chalk.svg",
+     "gzip_kb": 34.7
+    },
+    "_viewbox": [
+     800.0,
+     600.0
+    ]
+   }
+  },
+  "egg": {
+   "_source": {
+    "photo": "t_egg.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "egg/engraving/egg_engraving_themable.svg",
+     "gzip_kb": 21.5
+    },
+    "transparent": {
+     "file": "egg/engraving/egg_engraving_transparent.svg",
+     "gzip_kb": 21.5
+    },
+    "station": {
+     "file": "egg/engraving/egg_engraving_station.svg",
+     "gzip_kb": 21.5
+    },
+    "ink": {
+     "file": "egg/engraving/egg_engraving_ink.svg",
+     "gzip_kb": 21.5
+    },
+    "red": {
+     "file": "egg/engraving/egg_engraving_red.svg",
+     "gzip_kb": 21.5
+    },
+    "yellow": {
+     "file": "egg/engraving/egg_engraving_yellow.svg",
+     "gzip_kb": 21.5
+    },
+    "sepia": {
+     "file": "egg/engraving/egg_engraving_sepia.svg",
+     "gzip_kb": 21.5
+    },
+    "transparent_dark": {
+     "file": "egg/engraving/egg_engraving_transparent_dark.svg",
+     "gzip_kb": 20.1
+    },
+    "night": {
+     "file": "egg/engraving/egg_engraving_night.svg",
+     "gzip_kb": 20.1
+    },
+    "chalk": {
+     "file": "egg/engraving/egg_engraving_chalk.svg",
+     "gzip_kb": 20.1
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "egg/engraving_scene/egg_engraving_scene_themable.svg",
+     "gzip_kb": 24.6
+    },
+    "transparent": {
+     "file": "egg/engraving_scene/egg_engraving_scene_transparent.svg",
+     "gzip_kb": 24.6
+    },
+    "station": {
+     "file": "egg/engraving_scene/egg_engraving_scene_station.svg",
+     "gzip_kb": 24.6
+    },
+    "ink": {
+     "file": "egg/engraving_scene/egg_engraving_scene_ink.svg",
+     "gzip_kb": 24.6
+    },
+    "red": {
+     "file": "egg/engraving_scene/egg_engraving_scene_red.svg",
+     "gzip_kb": 24.6
+    },
+    "yellow": {
+     "file": "egg/engraving_scene/egg_engraving_scene_yellow.svg",
+     "gzip_kb": 24.6
+    },
+    "sepia": {
+     "file": "egg/engraving_scene/egg_engraving_scene_sepia.svg",
+     "gzip_kb": 24.6
+    },
+    "transparent_dark": {
+     "file": "egg/engraving_scene/egg_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 22.9
+    },
+    "night": {
+     "file": "egg/engraving_scene/egg_engraving_scene_night.svg",
+     "gzip_kb": 22.9
+    },
+    "chalk": {
+     "file": "egg/engraving_scene/egg_engraving_scene_chalk.svg",
+     "gzip_kb": 22.9
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "egg/engraving_bold/egg_engraving_bold_themable.svg",
+     "gzip_kb": 18.0
+    },
+    "transparent": {
+     "file": "egg/engraving_bold/egg_engraving_bold_transparent.svg",
+     "gzip_kb": 18.0
+    },
+    "station": {
+     "file": "egg/engraving_bold/egg_engraving_bold_station.svg",
+     "gzip_kb": 18.0
+    },
+    "ink": {
+     "file": "egg/engraving_bold/egg_engraving_bold_ink.svg",
+     "gzip_kb": 18.0
+    },
+    "red": {
+     "file": "egg/engraving_bold/egg_engraving_bold_red.svg",
+     "gzip_kb": 18.0
+    },
+    "yellow": {
+     "file": "egg/engraving_bold/egg_engraving_bold_yellow.svg",
+     "gzip_kb": 18.0
+    },
+    "sepia": {
+     "file": "egg/engraving_bold/egg_engraving_bold_sepia.svg",
+     "gzip_kb": 18.0
+    },
+    "transparent_dark": {
+     "file": "egg/engraving_bold/egg_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 16.9
+    },
+    "night": {
+     "file": "egg/engraving_bold/egg_engraving_bold_night.svg",
+     "gzip_kb": 16.9
+    },
+    "chalk": {
+     "file": "egg/engraving_bold/egg_engraving_bold_chalk.svg",
+     "gzip_kb": 16.9
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "egg/halftone/egg_halftone_themable.svg",
+     "gzip_kb": 24.5
+    },
+    "transparent": {
+     "file": "egg/halftone/egg_halftone_transparent.svg",
+     "gzip_kb": 24.5
+    },
+    "station": {
+     "file": "egg/halftone/egg_halftone_station.svg",
+     "gzip_kb": 24.5
+    },
+    "ink": {
+     "file": "egg/halftone/egg_halftone_ink.svg",
+     "gzip_kb": 24.5
+    },
+    "red": {
+     "file": "egg/halftone/egg_halftone_red.svg",
+     "gzip_kb": 24.5
+    },
+    "yellow": {
+     "file": "egg/halftone/egg_halftone_yellow.svg",
+     "gzip_kb": 24.5
+    },
+    "sepia": {
+     "file": "egg/halftone/egg_halftone_sepia.svg",
+     "gzip_kb": 24.5
+    },
+    "transparent_dark": {
+     "file": "egg/halftone/egg_halftone_transparent_dark.svg",
+     "gzip_kb": 24.4
+    },
+    "night": {
+     "file": "egg/halftone/egg_halftone_night.svg",
+     "gzip_kb": 24.4
+    },
+    "chalk": {
+     "file": "egg/halftone/egg_halftone_chalk.svg",
+     "gzip_kb": 24.4
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "egg/stipple/egg_stipple_themable.svg",
+     "gzip_kb": 38.7
+    },
+    "transparent": {
+     "file": "egg/stipple/egg_stipple_transparent.svg",
+     "gzip_kb": 38.7
+    },
+    "station": {
+     "file": "egg/stipple/egg_stipple_station.svg",
+     "gzip_kb": 38.7
+    },
+    "ink": {
+     "file": "egg/stipple/egg_stipple_ink.svg",
+     "gzip_kb": 38.7
+    },
+    "red": {
+     "file": "egg/stipple/egg_stipple_red.svg",
+     "gzip_kb": 38.7
+    },
+    "yellow": {
+     "file": "egg/stipple/egg_stipple_yellow.svg",
+     "gzip_kb": 38.7
+    },
+    "sepia": {
+     "file": "egg/stipple/egg_stipple_sepia.svg",
+     "gzip_kb": 38.7
+    },
+    "transparent_dark": {
+     "file": "egg/stipple/egg_stipple_transparent_dark.svg",
+     "gzip_kb": 38.5
+    },
+    "night": {
+     "file": "egg/stipple/egg_stipple_night.svg",
+     "gzip_kb": 38.5
+    },
+    "chalk": {
+     "file": "egg/stipple/egg_stipple_chalk.svg",
+     "gzip_kb": 38.5
+    },
+    "_viewbox": [
+     800.0,
+     1067.0
+    ]
+   }
+  },
+  "scrubs": {
+   "_source": {
+    "photo": "t_scrubs.jpg",
+    "mask": "t_scrubs.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "scrubs/engraving/scrubs_engraving_themable.svg",
+     "gzip_kb": 18.2
+    },
+    "transparent": {
+     "file": "scrubs/engraving/scrubs_engraving_transparent.svg",
+     "gzip_kb": 18.2
+    },
+    "station": {
+     "file": "scrubs/engraving/scrubs_engraving_station.svg",
+     "gzip_kb": 18.2
+    },
+    "ink": {
+     "file": "scrubs/engraving/scrubs_engraving_ink.svg",
+     "gzip_kb": 18.1
+    },
+    "red": {
+     "file": "scrubs/engraving/scrubs_engraving_red.svg",
+     "gzip_kb": 18.2
+    },
+    "yellow": {
+     "file": "scrubs/engraving/scrubs_engraving_yellow.svg",
+     "gzip_kb": 18.2
+    },
+    "sepia": {
+     "file": "scrubs/engraving/scrubs_engraving_sepia.svg",
+     "gzip_kb": 18.2
+    },
+    "transparent_dark": {
+     "file": "scrubs/engraving/scrubs_engraving_transparent_dark.svg",
+     "gzip_kb": 14.1
+    },
+    "night": {
+     "file": "scrubs/engraving/scrubs_engraving_night.svg",
+     "gzip_kb": 14.1
+    },
+    "chalk": {
+     "file": "scrubs/engraving/scrubs_engraving_chalk.svg",
+     "gzip_kb": 14.1
+    },
+    "_viewbox": [
+     1000.0,
+     1000.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_themable.svg",
+     "gzip_kb": 23.4
+    },
+    "transparent": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_transparent.svg",
+     "gzip_kb": 23.4
+    },
+    "station": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_station.svg",
+     "gzip_kb": 23.4
+    },
+    "ink": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_ink.svg",
+     "gzip_kb": 23.4
+    },
+    "red": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_red.svg",
+     "gzip_kb": 23.4
+    },
+    "yellow": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_yellow.svg",
+     "gzip_kb": 23.4
+    },
+    "sepia": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_sepia.svg",
+     "gzip_kb": 23.4
+    },
+    "transparent_dark": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 20.0
+    },
+    "night": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_night.svg",
+     "gzip_kb": 20.0
+    },
+    "chalk": {
+     "file": "scrubs/engraving_scene/scrubs_engraving_scene_chalk.svg",
+     "gzip_kb": 20.0
+    },
+    "_viewbox": [
+     1000.0,
+     1000.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_themable.svg",
+     "gzip_kb": 16.3
+    },
+    "transparent": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_transparent.svg",
+     "gzip_kb": 16.3
+    },
+    "station": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_station.svg",
+     "gzip_kb": 16.3
+    },
+    "ink": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_ink.svg",
+     "gzip_kb": 16.3
+    },
+    "red": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_red.svg",
+     "gzip_kb": 16.3
+    },
+    "yellow": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_yellow.svg",
+     "gzip_kb": 16.3
+    },
+    "sepia": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_sepia.svg",
+     "gzip_kb": 16.3
+    },
+    "transparent_dark": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 12.8
+    },
+    "night": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_night.svg",
+     "gzip_kb": 12.8
+    },
+    "chalk": {
+     "file": "scrubs/engraving_bold/scrubs_engraving_bold_chalk.svg",
+     "gzip_kb": 12.8
+    },
+    "_viewbox": [
+     1000.0,
+     1000.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "scrubs/halftone/scrubs_halftone_themable.svg",
+     "gzip_kb": 21.2
+    },
+    "transparent": {
+     "file": "scrubs/halftone/scrubs_halftone_transparent.svg",
+     "gzip_kb": 21.2
+    },
+    "station": {
+     "file": "scrubs/halftone/scrubs_halftone_station.svg",
+     "gzip_kb": 21.2
+    },
+    "ink": {
+     "file": "scrubs/halftone/scrubs_halftone_ink.svg",
+     "gzip_kb": 21.2
+    },
+    "red": {
+     "file": "scrubs/halftone/scrubs_halftone_red.svg",
+     "gzip_kb": 21.2
+    },
+    "yellow": {
+     "file": "scrubs/halftone/scrubs_halftone_yellow.svg",
+     "gzip_kb": 21.2
+    },
+    "sepia": {
+     "file": "scrubs/halftone/scrubs_halftone_sepia.svg",
+     "gzip_kb": 21.2
+    },
+    "transparent_dark": {
+     "file": "scrubs/halftone/scrubs_halftone_transparent_dark.svg",
+     "gzip_kb": 21.1
+    },
+    "night": {
+     "file": "scrubs/halftone/scrubs_halftone_night.svg",
+     "gzip_kb": 21.1
+    },
+    "chalk": {
+     "file": "scrubs/halftone/scrubs_halftone_chalk.svg",
+     "gzip_kb": 21.1
+    },
+    "_viewbox": [
+     1000.0,
+     1000.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "scrubs/stipple/scrubs_stipple_themable.svg",
+     "gzip_kb": 37.1
+    },
+    "transparent": {
+     "file": "scrubs/stipple/scrubs_stipple_transparent.svg",
+     "gzip_kb": 37.0
+    },
+    "station": {
+     "file": "scrubs/stipple/scrubs_stipple_station.svg",
+     "gzip_kb": 37.0
+    },
+    "ink": {
+     "file": "scrubs/stipple/scrubs_stipple_ink.svg",
+     "gzip_kb": 37.0
+    },
+    "red": {
+     "file": "scrubs/stipple/scrubs_stipple_red.svg",
+     "gzip_kb": 37.0
+    },
+    "yellow": {
+     "file": "scrubs/stipple/scrubs_stipple_yellow.svg",
+     "gzip_kb": 37.0
+    },
+    "sepia": {
+     "file": "scrubs/stipple/scrubs_stipple_sepia.svg",
+     "gzip_kb": 37.0
+    },
+    "transparent_dark": {
+     "file": "scrubs/stipple/scrubs_stipple_transparent_dark.svg",
+     "gzip_kb": 35.9
+    },
+    "night": {
+     "file": "scrubs/stipple/scrubs_stipple_night.svg",
+     "gzip_kb": 35.9
+    },
+    "chalk": {
+     "file": "scrubs/stipple/scrubs_stipple_chalk.svg",
+     "gzip_kb": 35.9
+    },
+    "_viewbox": [
+     800.0,
+     800.0
+    ]
+   }
+  },
+  "steps": {
+   "_source": {
+    "photo": "t_steps.jpg",
+    "mask": null,
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "steps/engraving/steps_engraving_themable.svg",
+     "gzip_kb": 15.8
+    },
+    "transparent": {
+     "file": "steps/engraving/steps_engraving_transparent.svg",
+     "gzip_kb": 15.8
+    },
+    "station": {
+     "file": "steps/engraving/steps_engraving_station.svg",
+     "gzip_kb": 15.8
+    },
+    "ink": {
+     "file": "steps/engraving/steps_engraving_ink.svg",
+     "gzip_kb": 15.8
+    },
+    "red": {
+     "file": "steps/engraving/steps_engraving_red.svg",
+     "gzip_kb": 15.8
+    },
+    "yellow": {
+     "file": "steps/engraving/steps_engraving_yellow.svg",
+     "gzip_kb": 15.8
+    },
+    "sepia": {
+     "file": "steps/engraving/steps_engraving_sepia.svg",
+     "gzip_kb": 15.8
+    },
+    "transparent_dark": {
+     "file": "steps/engraving/steps_engraving_transparent_dark.svg",
+     "gzip_kb": 15.4
+    },
+    "night": {
+     "file": "steps/engraving/steps_engraving_night.svg",
+     "gzip_kb": 15.4
+    },
+    "chalk": {
+     "file": "steps/engraving/steps_engraving_chalk.svg",
+     "gzip_kb": 15.4
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "steps/engraving_scene/steps_engraving_scene_themable.svg",
+     "gzip_kb": 22.9
+    },
+    "transparent": {
+     "file": "steps/engraving_scene/steps_engraving_scene_transparent.svg",
+     "gzip_kb": 22.9
+    },
+    "station": {
+     "file": "steps/engraving_scene/steps_engraving_scene_station.svg",
+     "gzip_kb": 22.9
+    },
+    "ink": {
+     "file": "steps/engraving_scene/steps_engraving_scene_ink.svg",
+     "gzip_kb": 22.9
+    },
+    "red": {
+     "file": "steps/engraving_scene/steps_engraving_scene_red.svg",
+     "gzip_kb": 22.9
+    },
+    "yellow": {
+     "file": "steps/engraving_scene/steps_engraving_scene_yellow.svg",
+     "gzip_kb": 22.9
+    },
+    "sepia": {
+     "file": "steps/engraving_scene/steps_engraving_scene_sepia.svg",
+     "gzip_kb": 22.9
+    },
+    "transparent_dark": {
+     "file": "steps/engraving_scene/steps_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 26.4
+    },
+    "night": {
+     "file": "steps/engraving_scene/steps_engraving_scene_night.svg",
+     "gzip_kb": 26.4
+    },
+    "chalk": {
+     "file": "steps/engraving_scene/steps_engraving_scene_chalk.svg",
+     "gzip_kb": 26.4
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "steps/engraving_bold/steps_engraving_bold_themable.svg",
+     "gzip_kb": 14.6
+    },
+    "transparent": {
+     "file": "steps/engraving_bold/steps_engraving_bold_transparent.svg",
+     "gzip_kb": 14.6
+    },
+    "station": {
+     "file": "steps/engraving_bold/steps_engraving_bold_station.svg",
+     "gzip_kb": 14.6
+    },
+    "ink": {
+     "file": "steps/engraving_bold/steps_engraving_bold_ink.svg",
+     "gzip_kb": 14.6
+    },
+    "red": {
+     "file": "steps/engraving_bold/steps_engraving_bold_red.svg",
+     "gzip_kb": 14.6
+    },
+    "yellow": {
+     "file": "steps/engraving_bold/steps_engraving_bold_yellow.svg",
+     "gzip_kb": 14.6
+    },
+    "sepia": {
+     "file": "steps/engraving_bold/steps_engraving_bold_sepia.svg",
+     "gzip_kb": 14.6
+    },
+    "transparent_dark": {
+     "file": "steps/engraving_bold/steps_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 14.3
+    },
+    "night": {
+     "file": "steps/engraving_bold/steps_engraving_bold_night.svg",
+     "gzip_kb": 14.3
+    },
+    "chalk": {
+     "file": "steps/engraving_bold/steps_engraving_bold_chalk.svg",
+     "gzip_kb": 14.3
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "steps/halftone/steps_halftone_themable.svg",
+     "gzip_kb": 19.8
+    },
+    "transparent": {
+     "file": "steps/halftone/steps_halftone_transparent.svg",
+     "gzip_kb": 19.7
+    },
+    "station": {
+     "file": "steps/halftone/steps_halftone_station.svg",
+     "gzip_kb": 19.7
+    },
+    "ink": {
+     "file": "steps/halftone/steps_halftone_ink.svg",
+     "gzip_kb": 19.7
+    },
+    "red": {
+     "file": "steps/halftone/steps_halftone_red.svg",
+     "gzip_kb": 19.7
+    },
+    "yellow": {
+     "file": "steps/halftone/steps_halftone_yellow.svg",
+     "gzip_kb": 19.7
+    },
+    "sepia": {
+     "file": "steps/halftone/steps_halftone_sepia.svg",
+     "gzip_kb": 19.7
+    },
+    "transparent_dark": {
+     "file": "steps/halftone/steps_halftone_transparent_dark.svg",
+     "gzip_kb": 20.1
+    },
+    "night": {
+     "file": "steps/halftone/steps_halftone_night.svg",
+     "gzip_kb": 20.1
+    },
+    "chalk": {
+     "file": "steps/halftone/steps_halftone_chalk.svg",
+     "gzip_kb": 20.1
+    },
+    "_viewbox": [
+     1000.0,
+     750.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "steps/stipple/steps_stipple_themable.svg",
+     "gzip_kb": 35.4
+    },
+    "transparent": {
+     "file": "steps/stipple/steps_stipple_transparent.svg",
+     "gzip_kb": 35.4
+    },
+    "station": {
+     "file": "steps/stipple/steps_stipple_station.svg",
+     "gzip_kb": 35.4
+    },
+    "ink": {
+     "file": "steps/stipple/steps_stipple_ink.svg",
+     "gzip_kb": 35.4
+    },
+    "red": {
+     "file": "steps/stipple/steps_stipple_red.svg",
+     "gzip_kb": 35.4
+    },
+    "yellow": {
+     "file": "steps/stipple/steps_stipple_yellow.svg",
+     "gzip_kb": 35.4
+    },
+    "sepia": {
+     "file": "steps/stipple/steps_stipple_sepia.svg",
+     "gzip_kb": 35.4
+    },
+    "transparent_dark": {
+     "file": "steps/stipple/steps_stipple_transparent_dark.svg",
+     "gzip_kb": 34.6
+    },
+    "night": {
+     "file": "steps/stipple/steps_stipple_night.svg",
+     "gzip_kb": 34.6
+    },
+    "chalk": {
+     "file": "steps/stipple/steps_stipple_chalk.svg",
+     "gzip_kb": 34.6
+    },
+    "_viewbox": [
+     800.0,
+     600.0
+    ]
+   }
+  },
+  "ayutthaya": {
+   "_source": {
+    "photo": "t_ayutthaya.jpg",
+    "mask": "t_ayutthaya.mask.png",
+    "outpaint": false
+   },
+   "engraving": {
+    "themable": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_themable.svg",
+     "gzip_kb": 17.4
+    },
+    "transparent": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_transparent.svg",
+     "gzip_kb": 17.4
+    },
+    "station": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_station.svg",
+     "gzip_kb": 17.4
+    },
+    "ink": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_ink.svg",
+     "gzip_kb": 17.4
+    },
+    "red": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_red.svg",
+     "gzip_kb": 17.4
+    },
+    "yellow": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_yellow.svg",
+     "gzip_kb": 17.4
+    },
+    "sepia": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_sepia.svg",
+     "gzip_kb": 17.4
+    },
+    "transparent_dark": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_transparent_dark.svg",
+     "gzip_kb": 19.3
+    },
+    "night": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_night.svg",
+     "gzip_kb": 19.2
+    },
+    "chalk": {
+     "file": "ayutthaya/engraving/ayutthaya_engraving_chalk.svg",
+     "gzip_kb": 19.2
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_scene": {
+    "themable": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_themable.svg",
+     "gzip_kb": 42.0
+    },
+    "transparent": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_transparent.svg",
+     "gzip_kb": 42.0
+    },
+    "station": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_station.svg",
+     "gzip_kb": 42.0
+    },
+    "ink": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_ink.svg",
+     "gzip_kb": 42.0
+    },
+    "red": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_red.svg",
+     "gzip_kb": 42.0
+    },
+    "yellow": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_yellow.svg",
+     "gzip_kb": 42.0
+    },
+    "sepia": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_sepia.svg",
+     "gzip_kb": 42.0
+    },
+    "transparent_dark": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_transparent_dark.svg",
+     "gzip_kb": 44.7
+    },
+    "night": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_night.svg",
+     "gzip_kb": 44.7
+    },
+    "chalk": {
+     "file": "ayutthaya/engraving_scene/ayutthaya_engraving_scene_chalk.svg",
+     "gzip_kb": 44.7
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "engraving_bold": {
+    "themable": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_themable.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_transparent.svg",
+     "gzip_kb": 15.2
+    },
+    "station": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_station.svg",
+     "gzip_kb": 15.2
+    },
+    "ink": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_ink.svg",
+     "gzip_kb": 15.2
+    },
+    "red": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_red.svg",
+     "gzip_kb": 15.2
+    },
+    "yellow": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_yellow.svg",
+     "gzip_kb": 15.2
+    },
+    "sepia": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_sepia.svg",
+     "gzip_kb": 15.2
+    },
+    "transparent_dark": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_transparent_dark.svg",
+     "gzip_kb": 16.4
+    },
+    "night": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_night.svg",
+     "gzip_kb": 16.4
+    },
+    "chalk": {
+     "file": "ayutthaya/engraving_bold/ayutthaya_engraving_bold_chalk.svg",
+     "gzip_kb": 16.4
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "halftone": {
+    "themable": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_themable.svg",
+     "gzip_kb": 17.0
+    },
+    "transparent": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_transparent.svg",
+     "gzip_kb": 16.9
+    },
+    "station": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_station.svg",
+     "gzip_kb": 16.9
+    },
+    "ink": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_ink.svg",
+     "gzip_kb": 16.9
+    },
+    "red": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_red.svg",
+     "gzip_kb": 16.9
+    },
+    "yellow": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_yellow.svg",
+     "gzip_kb": 16.9
+    },
+    "sepia": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_sepia.svg",
+     "gzip_kb": 16.9
+    },
+    "transparent_dark": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_transparent_dark.svg",
+     "gzip_kb": 17.0
+    },
+    "night": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_night.svg",
+     "gzip_kb": 17.0
+    },
+    "chalk": {
+     "file": "ayutthaya/halftone/ayutthaya_halftone_chalk.svg",
+     "gzip_kb": 17.0
+    },
+    "_viewbox": [
+     1000.0,
+     1333.0
+    ]
+   },
+   "stipple": {
+    "themable": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_themable.svg",
+     "gzip_kb": 36.8
+    },
+    "transparent": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_transparent.svg",
+     "gzip_kb": 36.7
+    },
+    "station": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_station.svg",
+     "gzip_kb": 36.7
+    },
+    "ink": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_ink.svg",
+     "gzip_kb": 36.7
+    },
+    "red": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_red.svg",
+     "gzip_kb": 36.7
+    },
+    "yellow": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_yellow.svg",
+     "gzip_kb": 36.7
+    },
+    "sepia": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_sepia.svg",
+     "gzip_kb": 36.7
+    },
+    "transparent_dark": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_transparent_dark.svg",
+     "gzip_kb": 37.4
+    },
+    "night": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_night.svg",
+     "gzip_kb": 37.3
+    },
+    "chalk": {
+     "file": "ayutthaya/stipple/ayutthaya_stipple_chalk.svg",
+     "gzip_kb": 37.3
+    },
+    "_viewbox": [
+     800.0,
+     1067.0
+    ]
+   }
+  }
+ },
+ "logo": {
+  "logo_badge_night": "logo/logo_badge_night.svg",
+  "logo_badge_station": "logo/logo_badge_station.svg"
+ },
+ "wallpapers": {
+  "wallpaper_desktop_2560x1440_ink": "wallpapers/wallpaper_desktop_2560x1440_ink.svg",
+  "wallpaper_desktop_2560x1440_night": "wallpapers/wallpaper_desktop_2560x1440_night.svg",
+  "wallpaper_desktop_2560x1440_station": "wallpapers/wallpaper_desktop_2560x1440_station.svg",
+  "wallpaper_phone_1170x2532_ink": "wallpapers/wallpaper_phone_1170x2532_ink.svg",
+  "wallpaper_phone_1170x2532_night": "wallpapers/wallpaper_phone_1170x2532_night.svg",
+  "wallpaper_phone_1170x2532_station": "wallpapers/wallpaper_phone_1170x2532_station.svg"
+ }
+}

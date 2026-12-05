@@ -1,0 +1,9 @@
+# scratch and caches
+work/
+gen/out/
+legacy/v0/work/
+__pycache__/
+*.pyc
+*.measure.npz
+# third-party model weights: scripts/fetch_models.sh
+models/
