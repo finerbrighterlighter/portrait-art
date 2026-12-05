@@ -82,7 +82,7 @@ Left: the photo, cut at the top. Middle: the outpaint; only the strip above the 
 
 ### Cut-out masks
 
-The 256 px segmenter guesses edges on hard photos: dark clothes on a dark room, other people close by, gaps between arms and body. `gen/birefnet_mask.py` runs BiRefNet at 1024 px and writes `src/<photo>.mask.png`. When that file exists, `pa/measure.py` uses it as the person outline, fills holes smaller than 1 % of the figure, and keeps the segmenter's classes inside it. BiRefNet loads with `trust_remote_code`: the model's Python code and weights download from the `ZhengPeng7/BiRefNet` Hugging Face repository, then run on this machine's GPU. Nothing is sent to a service. Running downloaded code is the security risk; the owner approved that.
+The 256 px segmenter guesses edges on hard photos: dark clothes on a dark room, other people close by, gaps between arms and body. `gen/birefnet_mask.py` runs BiRefNet at 1024 px and writes `src/<photo>.mask.png`. When that file exists, `pa/measure.py` uses it as the person outline, fills holes smaller than 1 % of the figure, and keeps the segmenter's classes inside it. BiRefNet loads with `trust_remote_code`: the model's Python code and weights download from the `ZhengPeng7/BiRefNet` Hugging Face repository, then run on this machine's GPU. Nothing is sent to a service.
 
 ![Segmenter outline in red, final outline in cyan](docs/img/gen_cutout.jpg)
 
