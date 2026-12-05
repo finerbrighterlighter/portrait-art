@@ -66,7 +66,7 @@ if __name__ == "__main__":
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else DUCK
     out = ROOT / "kit/logo"
     # cream card (kit palette); transparent navy; README pair: GitHub text colours for light and dark mode
-    for tag, ink, paper in (("", INK, PAPER), ("_transparent", INK, None), ("_light", "#1f2328", None), ("_dark", "#e6edf3", None)):
+    for tag, ink, paper in (("", INK, PAPER), ("_transparent", INK, None), ("_light", "#1f2328", None), ("_dark", "#f0f6fc", None)):
         svg = duck_svg(src, ink=ink, paper=paper, invert=tag == "_dark"); f = out / f"duck_engraving{tag}.svg"; f.write_text(svg)
         for px in (128, 256, 512):
             (out / f"duck_engraving{tag}_{px}.png").write_bytes(cairosvg.svg2png(bytestring=svg.encode(), output_width=px))
