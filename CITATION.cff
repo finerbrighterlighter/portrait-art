@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "portrait_art: code-made vector portraits"
+abstract: "Turns photos into vector portraits (SVG). The main style is a banknote-type line engraving; halftone and stipple are alternatives."
+type: software
+authors:
+  - family-names: Teza
+    given-names: Htun
+repository-code: "https://github.com/finerbrighterlighter/portrait-art"
+license: MIT
+keywords:
+  - engraving
+  - vector portrait
+  - SVG
+  - generative art

@@ -34,6 +34,17 @@ def engrave(src, mode="wrap", n_face=40, minw=0.08, maxw=0.95, step=3, bulge=3.0
     s = W / rgb.shape[1]
     face_h = (np.ptp(pts[:, 1]) * s) if pts is not None else H * 0.3
     gap = max(min_gap, face_h / n_face)                     # ~n_face lines across the face
+    centre = (pts[4] * s) if pts is not None else (W / 2, H / 3)
+    o = head(W, H) + [f'<path transform="scale({1/Q})" fill="{INK}" d="{"".join(lines(d, person, gap, mode, minw, maxw, step, bulge, bg, bg_minw, centre))}"/>']
+    if strands:
+        o.append(stray_strands(src, W, H, gap))
+    o.append("</svg>")
+    return "\n".join(o)
+
+def lines(d, person, gap, mode="wrap", minw=0.08, maxw=0.95, step=3, bulge=3.0, bg=0.0, bg_minw=0.05, centre=None, bend=1.0):
+    """Engraved line paths (x4 coordinates) for an ink map d and a figure matte person, both HxW in 0..1.
+    bend scales how far tone and the dome push the lines (0 = straight lines, for flat planes)."""
+    H, W = d.shape
     ds = cv2.GaussianBlur(d, (0, 0), max(0.8, gap * 0.12))
     inside = person > 0.5
     wt = person + bg * (1 - person); mw = minw * person + (bg_minw if bg > 0 else 0) * (1 - person)
@@ -43,6 +54,7 @@ def engrave(src, mode="wrap", n_face=40, minw=0.08, maxw=0.95, step=3, bulge=3.0
     paths = []
     if mode in ("wave", "wrap"):
         g = (tone - 0.3) * gap * 1.6 if mode == "wave" else -dome * gap * bulge + (tone - 0.3) * gap * 0.8
+        g = g * bend
         xs = np.arange(0, W + step, step).astype(float)
         for li, c in enumerate(np.arange(-gap * 4, H + gap * 4, gap)):
             ys = np.full_like(xs, c)
@@ -53,7 +65,7 @@ def engrave(src, mode="wrap", n_face=40, minw=0.08, maxw=0.95, step=3, bulge=3.0
             for a, b in runs(hw > 0.2):
                 if b - a >= 2: paths.append(ribbon(xs[a:b], ys[a:b], hw[a:b]))
     else:  # rings around the nose tip
-        cx, cy = (pts[4] * s) if pts is not None else (W / 2, H / 3)
+        cx, cy = centre if centre is not None else (W / 2, H / 3)
         th = np.linspace(0, 2 * np.pi, int(2 * np.pi * np.hypot(W, H) / step))
         for c in np.arange(gap * 0.5, np.hypot(W, H), gap):
             r = np.full_like(th, c)
@@ -63,11 +75,7 @@ def engrave(src, mode="wrap", n_face=40, minw=0.08, maxw=0.95, step=3, bulge=3.0
             hw = 0.5 * gap * (sample(mw, xs, ys) + (maxw - minw) * sample(ds, xs, ys)) * np.minimum(1, sample(wt, xs, ys) * 2) * ok
             for a, b in runs(hw > 0.2):
                 if b - a >= 2: paths.append(ribbon(xs[a:b], ys[a:b], hw[a:b]))
-    o = head(W, H) + [f'<path transform="scale({1/Q})" fill="{INK}" d="{"".join(paths)}"/>']
-    if strands:
-        o.append(stray_strands(src, W, H, gap))
-    o.append("</svg>")
-    return "\n".join(o)
+    return paths
 
 if __name__ == "__main__":
     src = Path(sys.argv[1]); modes = sys.argv[2:] or ["wave", "wrap", "rings"]

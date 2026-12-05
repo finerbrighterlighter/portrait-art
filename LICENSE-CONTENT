@@ -7,5 +7,11 @@ You may view these files and link to this repository. You may not copy,
 modify, redistribute or use them (including as training data) without
 written permission from the copyright holder.
 
+Exception: the duck logo files (kit/logo/duck_engraving*) are not made from
+the photos. They are an engraved version of the duck mascot artwork and are
+under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit:
+  Duck mascot by Htun Teza, CC BY 4.0
+  https://github.com/finerbrighterlighter/duck-mascot
+
 The code in this repository is under the MIT licence (see LICENSE).
 Third-party tools and models keep their own licences (see README, Credits).

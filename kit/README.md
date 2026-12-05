@@ -14,7 +14,8 @@ kit/
     <photo>_<style>_transparent_dark.svg  same, built for light ink on dark paper
     <photo>_<style>_<palette>.svg    fixed palettes
     <photo>_<style>_preview.png
-  logo/                         round badges (station, night), SVG + PNG 64-512
+  logo/                         round badges (station, night), SVG + PNG 64-512;
+                                duck_engraving* project logo (python -m pa.duck_logo)
   wallpapers/                   desktop 2560x1440 (Calton Hill), phone 1170x2532 (close-up)
 ```
 
@@ -101,4 +102,5 @@ Light ink on dark paper (for example cream on navy) needs a different master, be
 - `laugh` and `shrine` build from `src/*_outpaint.jpg`. Only the strip above the original top edge (the crown of the hair) is estimated by a local inpainting model; everything else is the real photo.
 
 - The logo badge is for avatars and badges, 128 px and up. Favicons stay the duck.
+- The project logo is the duck mascot, engraved by `pa/duck_logo.py`. Each isometric plane gets its own hatch direction: top 0°, left 30°, right -30°. The line width shows the facet colour. Variants: cream card, transparent navy, and a README pair on transparent ground (`_light`: dark lines for light mode, `_dark`: light lines for dark mode). The files are CC BY 4.0, not all rights reserved.
 - The photos and this kit show the owner. They are all rights reserved (`LICENSE-CONTENT`); other people's faces are blurred.

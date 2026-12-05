@@ -1,4 +1,22 @@
-# portrait_art
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="kit/logo/duck_engraving_dark.svg">
+    <img src="kit/logo/duck_engraving_light.svg" width="180" alt="The project duck, drawn as a line engraving">
+  </picture>
+</p>
+
+<h1 align="center">portrait_art</h1>
+
+<p align="center">Code-made vector portraits. The main output is a banknote-type line engraving.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white" alt="Python 3.11">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-00205b" alt="Code licence: MIT"></a>
+  <a href="LICENSE-CONTENT"><img src="https://img.shields.io/badge/images-all%20rights%20reserved-00205b" alt="Images: all rights reserved"></a>
+  <img src="https://img.shields.io/badge/output-SVG-FFB13B?logo=svg&logoColor=black" alt="Output: SVG">
+  <a href="https://github.com/finerbrighterlighter/portrait-art/commits"><img src="https://img.shields.io/github/last-commit/finerbrighterlighter/portrait-art" alt="Last commit"></a>
+  <img src="https://img.shields.io/github/repo-size/finerbrighterlighter/portrait-art" alt="Repository size">
+</p>
 
 This project turns the owner's photos into vector portraits (SVG). The main style is a banknote-type engraving. Halftone and stipple are alternatives. Every line and dot in a portrait comes from code that reads the real photo.
 
@@ -14,6 +32,7 @@ The work has two parts:
 - Plan and decisions: `docs/plan.md`, `docs/report.md`
 - Method research: `research/methods.md`, `research/styles_catalogue.md`
 - Portrait kit (styles, palettes, logo, wallpapers): `kit/`, see `kit/README.md`
+- Contributing, security and citation: `CONTRIBUTING.md`, `SECURITY.md`, `CITATION.cff`
 
 ## Results
 
@@ -196,6 +215,7 @@ This project stands on other people's work. Licences: see each link.
 |---|---|
 | Code: `pa/`, `gen/`, `scripts/`, `docs/*.py`, `hero/*.py`, `legacy/` code | MIT, see `LICENSE` |
 | Photos and every image made from them: `src/`, `kit/`, `out/`, `hero/` images, `docs/img/`, `legacy/v0/out/` | All rights reserved, see `LICENSE-CONTENT` |
+| Duck logo: `kit/logo/duck_engraving*` | CC BY 4.0, an engraved version of the [duck mascot](https://github.com/finerbrighterlighter/duck-mascot) by Htun Teza |
 
 You may reuse the code on your own photos. The photos and portraits show the owner and stay the owner's.
 
